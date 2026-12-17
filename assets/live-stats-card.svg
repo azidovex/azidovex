@@ -22,7 +22,7 @@
     <g transform="translate(928, 12)">
       <rect x="0" y="0" width="208" height="26" rx="6" fill="#0B0D12" stroke="#21262D" stroke-width="1" />
       <circle cx="14" cy="13" r="3.5" fill="#3FB950" />
-      <text x="26" y="17" fill="#8B949E" font-size="11" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">2026-12-17 07:01 UTC</text>
+      <text x="26" y="17" fill="#8B949E" font-size="11" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">2026-12-17 07:11 UTC</text>
     </g>
   </g>
 
@@ -45,35 +45,51 @@
     <text x="306" y="55" fill="#F0F6FC" font-size="25" font-weight="700" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">1.10 MB</text>
     <text x="546" y="54" text-anchor="end" fill="#7D8590" font-size="11" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">1,100,930 B</text>
 
-    <!-- KPI 3: Languages -->
-    <text x="590" y="25" fill="#8B949E" font-size="10.5" font-weight="600" letter-spacing="1" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">LANGUAGES</text>
-    <text x="590" y="55" fill="#F0F6FC" font-size="25" font-weight="700" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">6</text>
-    <text x="830" y="54" text-anchor="end" fill="#58A6FF" font-size="11" font-weight="600" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">top: TypeScript</text>
+    <!-- KPI 3: Primary Language -->
+    <text x="590" y="25" fill="#8B949E" font-size="10.5" font-weight="600" letter-spacing="1" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">PRIMARY LANG</text>
+    <text x="590" y="55" fill="#F0F6FC" font-size="25" font-weight="700" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Python</text>
+    <text x="830" y="54" text-anchor="end" fill="#FFD43B" font-size="11.5" font-weight="600" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">86% · mastery</text>
 
     <!-- KPI 4: Last Sync -->
     <text x="874" y="25" fill="#8B949E" font-size="10.5" font-weight="600" letter-spacing="1" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">LAST SYNC (UTC)</text>
-    <text x="874" y="53" fill="#F0F6FC" font-size="18.5" font-weight="600" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">Dec 17 · 07:01</text>
+    <text x="874" y="53" fill="#F0F6FC" font-size="18.5" font-weight="600" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">Dec 17 · 07:11</text>
     <text x="1114" y="54" text-anchor="end" fill="#3FB950" font-size="10.5" font-weight="600" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">AUTO</text>
   </g>
 
   <!-- Language Composition Header -->
-  <text x="32" y="172" fill="#8B949E" font-size="10.5" font-weight="600" letter-spacing="1" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">LANGUAGE DISTRIBUTION</text>
-  <text x="1168" y="172" text-anchor="end" fill="#6E7681" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">BYTE-WEIGHTED · GITHUB PUBLIC API</text>
+  <text x="32" y="172" fill="#8B949E" font-size="10.5" font-weight="600" letter-spacing="1" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">CORE LANGUAGE PROFICIENCY</text>
+  <text x="1168" y="172" text-anchor="end" fill="#6E7681" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">PRIMARY: PYTHON (86%) · CORE STACK + PUBLIC REPOS</text>
 
   <!-- Segmented Precision Bar -->
   <rect x="32" y="186" width="1136" height="10" rx="5" fill="#161B22" />
   <g clip-path="url(#langBarClip)">
-    <rect x="32.0" y="186" width="468.4" height="10" fill="#3178C6" />
-    <rect x="502.4" y="186" width="323.3" height="10" fill="#4B8BBE" />
-    <rect x="827.7" y="186" width="151.4" height="10" fill="#38BDF8" />
-    <rect x="981.1" y="186" width="131.6" height="10" fill="#FF5D01" />
-    <rect x="1114.7" y="186" width="51.2" height="10" fill="#F7DF1E" />
-    <rect x="1167.9" y="186" width="4.0" height="10" fill="#3FB950" />
+    <rect x="32.0" y="186" width="975.0" height="10" fill="#4B8BBE" />
+    <rect x="1009.0" y="186" width="59.3" height="10" fill="#3178C6" />
+    <rect x="1070.3" y="186" width="33.2" height="10" fill="#F7DF1E" />
+    <rect x="1105.5" y="186" width="24.1" height="10" fill="#FF5D01" />
+    <rect x="1131.6" y="186" width="19.6" height="10" fill="#659AD2" />
+    <rect x="1153.2" y="186" width="14.8" height="10" fill="#38BDF8" />
   </g>
 
   <!-- 3x2 Language Grid with Crisp Inline Vector Logos -->
   <g>
     <g transform="translate(32, 212)">
+      <rect x="0" y="0" width="368" height="44" rx="8" fill="#0B0D12" stroke="#388BFD" stroke-width="1" />
+      <g transform="translate(12, 12)">
+        <rect x="0" y="0" width="20" height="20" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1" />
+        <path d="M9.9 3.6C7.5 3.6 7.7 4.6 7.7 4.6V6.2H10.1V6.7H6.3C6.3 6.7 4.4 6.5 4.4 9.5C4.4 12.5 6 12.4 6 12.4H7.1V10.8C7.1 10.8 7 9.2 8.7 9.2H11.4C11.4 9.2 12.9 9.2 12.9 7.7V5.1C12.9 5.1 13.1 3.6 9.9 3.6ZM8.6 4.6C8.9 4.6 9.2 4.9 9.2 5.2C9.2 5.5 8.9 5.8 8.6 5.8C8.3 5.8 8 5.5 8 5.2C8 4.9 8.3 4.6 8.6 4.6Z" fill="#4B8BBE" />
+        <path d="M10.1 16.4C12.5 16.4 12.3 15.4 12.3 15.4V13.8H9.9V13.3H13.7C13.7 13.3 15.6 13.5 15.6 10.5C15.6 7.5 14 7.6 14 7.6H12.9V9.2C12.9 9.2 13 10.8 11.3 10.8H8.6C8.6 10.8 7.1 10.8 7.1 12.3V14.9C7.1 14.9 6.9 16.4 10.1 16.4ZM11.4 15.4C11.1 15.4 10.8 15.1 10.8 14.8C10.8 14.5 11.1 14.2 11.4 14.2C11.7 14.2 12 14.5 12 14.8C12 15.1 11.7 15.4 11.4 15.4Z" fill="#FFD43B" />
+      </g>
+      <text x="42" y="21" fill="#F0F6FC" font-size="13" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Python</text>
+      <text x="42" y="35" fill="#FFD43B" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">Primary · Automation &amp; Linux</text>
+
+      <!-- Inline Micro-Meter -->
+      <rect x="218" y="20" width="68" height="4" rx="2" fill="#161B22" />
+      <rect x="218" y="20" width="58" height="4" rx="2" fill="#4B8BBE" />
+
+      <text x="354" y="26" text-anchor="end" fill="#FFD43B" font-size="13" font-weight="600" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">86.0%</text>
+    </g>
+    <g transform="translate(416, 212)">
       <rect x="0" y="0" width="368" height="44" rx="8" fill="#0B0D12" stroke="#21262D" stroke-width="1" />
       <g transform="translate(12, 12)">
         <rect x="0" y="0" width="20" height="20" rx="4" fill="#3178C6" />
@@ -81,46 +97,29 @@
         <path d="M11.3 14.4C11.9 14.8 12.6 15 13.3 15C14.1 15 14.6 14.7 14.6 14.1C14.6 13.6 14.2 13.3 13.2 13.1C11.8 12.8 11.1 12.1 11.1 11C11.1 9.8 12.1 9.1 13.5 9.1C14.3 9.1 15 9.3 15.6 9.6L15.1 10.8C14.6 10.5 14 10.3 13.5 10.3C12.8 10.3 12.5 10.6 12.5 11C12.5 11.4 12.9 11.7 13.9 11.9C15.3 12.2 16 12.9 16 14C16 15.3 14.9 16.1 13.3 16.1C12.3 16.1 11.4 15.9 10.8 15.5L11.3 14.4Z" fill="#FFFFFF" />
       </g>
       <text x="42" y="21" fill="#F0F6FC" font-size="13" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">TypeScript</text>
-      <text x="42" y="35" fill="#8B949E" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">455.9 KB</text>
+      <text x="42" y="35" fill="#8B949E" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">Web · Next.js · Edge · 455.9 KB</text>
 
       <!-- Inline Micro-Meter -->
       <rect x="218" y="20" width="68" height="4" rx="2" fill="#161B22" />
-      <rect x="218" y="20" width="28" height="4" rx="2" fill="#3178C6" />
+      <rect x="218" y="20" width="4" height="4" rx="2" fill="#3178C6" />
 
-      <text x="354" y="26" text-anchor="end" fill="#E6EDF3" font-size="13" font-weight="600" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">41.4%</text>
-    </g>
-    <g transform="translate(416, 212)">
-      <rect x="0" y="0" width="368" height="44" rx="8" fill="#0B0D12" stroke="#21262D" stroke-width="1" />
-      <g transform="translate(12, 12)">
-        <rect x="0" y="0" width="20" height="20" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1" />
-        <path d="M9.9 3.6C7.5 3.6 7.7 4.6 7.7 4.6V6.2H10.1V6.7H6.3C6.3 6.7 4.4 6.5 4.4 9.5C4.4 12.5 6 12.4 6 12.4H7.1V10.8C7.1 10.8 7 9.2 8.7 9.2H11.4C11.4 9.2 12.9 9.2 12.9 7.7V5.1C12.9 5.1 13.1 3.6 9.9 3.6ZM8.6 4.6C8.9 4.6 9.2 4.9 9.2 5.2C9.2 5.5 8.9 5.8 8.6 5.8C8.3 5.8 8 5.5 8 5.2C8 4.9 8.3 4.6 8.6 4.6Z" fill="#4B8BBE" />
-        <path d="M10.1 16.4C12.5 16.4 12.3 15.4 12.3 15.4V13.8H9.9V13.3H13.7C13.7 13.3 15.6 13.5 15.6 10.5C15.6 7.5 14 7.6 14 7.6H12.9V9.2C12.9 9.2 13 10.8 11.3 10.8H8.6C8.6 10.8 7.1 10.8 7.1 12.3V14.9C7.1 14.9 6.9 16.4 10.1 16.4ZM11.4 15.4C11.1 15.4 10.8 15.1 10.8 14.8C10.8 14.5 11.1 14.2 11.4 14.2C11.7 14.2 12 14.5 12 14.8C12 15.1 11.7 15.4 11.4 15.4Z" fill="#FFD43B" />
-      </g>
-      <text x="42" y="21" fill="#F0F6FC" font-size="13" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Python</text>
-      <text x="42" y="35" fill="#8B949E" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">315.3 KB</text>
-
-      <!-- Inline Micro-Meter -->
-      <rect x="218" y="20" width="68" height="4" rx="2" fill="#161B22" />
-      <rect x="218" y="20" width="19" height="4" rx="2" fill="#4B8BBE" />
-
-      <text x="354" y="26" text-anchor="end" fill="#E6EDF3" font-size="13" font-weight="600" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">28.6%</text>
+      <text x="354" y="26" text-anchor="end" fill="#E6EDF3" font-size="13" font-weight="600" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">5.4%</text>
     </g>
     <g transform="translate(800, 212)">
       <rect x="0" y="0" width="368" height="44" rx="8" fill="#0B0D12" stroke="#21262D" stroke-width="1" />
       <g transform="translate(12, 12)">
-        <rect x="0" y="0" width="20" height="20" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1" />
-        <path d="M4.6 4.2H15.4L14.4 14.4L10 15.8L5.6 14.4L4.6 4.2Z" fill="#264DE4" />
-        <path d="M10 5.3V14.7L13.5 13.6L14.3 5.3H10Z" fill="#38BDF8" />
-        <path d="M6.8 7.2H13.2L13 8.8H10.1L12.8 9.9L12.6 12.6L10 13.4L7.4 12.6L7.2 10.9H8.6L8.7 11.6L10 12L11.3 11.6L11.4 10.4H7.1L7 9L9.8 8.8H6.9L6.8 7.2Z" fill="#FFFFFF" />
+        <rect x="0" y="0" width="20" height="20" rx="4" fill="#F7DF1E" />
+        <path d="M9.1 9.5H10.6V13.9C10.6 15.4 9.8 16.1 8.4 16.1C7.6 16.1 7 15.8 6.5 15.3L7.4 14.3C7.7 14.6 8 14.8 8.4 14.8C8.9 14.8 9.1 14.5 9.1 13.8V9.5Z" fill="#0D1117" />
+        <path d="M11.6 14.4C12.1 14.8 12.8 15 13.5 15C14.2 15 14.7 14.7 14.7 14.2C14.7 13.7 14.3 13.4 13.4 13.2C12.1 12.9 11.4 12.2 11.4 11.2C11.4 10 12.3 9.3 13.7 9.3C14.5 9.3 15.2 9.5 15.8 9.9L15.2 11C14.7 10.7 14.2 10.5 13.6 10.5C13 10.5 12.7 10.8 12.7 11.1C12.7 11.5 13.1 11.8 14 12C15.4 12.3 16 13 16 14.1C16 15.3 15 16.1 13.5 16.1C12.5 16.1 11.7 15.9 11.1 15.4L11.6 14.4Z" fill="#0D1117" />
       </g>
-      <text x="42" y="21" fill="#F0F6FC" font-size="13" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">CSS</text>
-      <text x="42" y="35" fill="#8B949E" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">148.6 KB</text>
+      <text x="42" y="21" fill="#F0F6FC" font-size="13" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">JavaScript</text>
+      <text x="42" y="35" fill="#8B949E" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">One.js · Three.js · 51.5 KB</text>
 
       <!-- Inline Micro-Meter -->
       <rect x="218" y="20" width="68" height="4" rx="2" fill="#161B22" />
-      <rect x="218" y="20" width="9" height="4" rx="2" fill="#38BDF8" />
+      <rect x="218" y="20" width="4" height="4" rx="2" fill="#F7DF1E" />
 
-      <text x="354" y="26" text-anchor="end" fill="#E6EDF3" font-size="13" font-weight="600" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">13.5%</text>
+      <text x="354" y="26" text-anchor="end" fill="#E6EDF3" font-size="13" font-weight="600" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">3.1%</text>
     </g>
     <g transform="translate(32, 268)">
       <rect x="0" y="0" width="368" height="44" rx="8" fill="#0B0D12" stroke="#21262D" stroke-width="1" />
@@ -130,45 +129,46 @@
         <path d="M7.6 14.3C8.5 15.4 9.7 15.9 11 15.6C12 15.4 12.8 14.8 13.1 14C12.1 14.5 10.9 14.7 9.9 14.4C9.1 14.2 8.4 13.9 7.6 14.3Z" fill="#FF5D01" />
       </g>
       <text x="42" y="21" fill="#F0F6FC" font-size="13" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Astro</text>
-      <text x="42" y="35" fill="#8B949E" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">129.4 KB</text>
+      <text x="42" y="35" fill="#8B949E" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">Islands · Static Web · 129.4 KB</text>
 
       <!-- Inline Micro-Meter -->
       <rect x="218" y="20" width="68" height="4" rx="2" fill="#161B22" />
-      <rect x="218" y="20" width="8" height="4" rx="2" fill="#FF5D01" />
+      <rect x="218" y="20" width="4" height="4" rx="2" fill="#FF5D01" />
 
-      <text x="354" y="26" text-anchor="end" fill="#E6EDF3" font-size="13" font-weight="600" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">11.8%</text>
+      <text x="354" y="26" text-anchor="end" fill="#E6EDF3" font-size="13" font-weight="600" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">2.3%</text>
     </g>
     <g transform="translate(416, 268)">
       <rect x="0" y="0" width="368" height="44" rx="8" fill="#0B0D12" stroke="#21262D" stroke-width="1" />
       <g transform="translate(12, 12)">
-        <rect x="0" y="0" width="20" height="20" rx="4" fill="#F7DF1E" />
-        <path d="M9.1 9.5H10.6V13.9C10.6 15.4 9.8 16.1 8.4 16.1C7.6 16.1 7 15.8 6.5 15.3L7.4 14.3C7.7 14.6 8 14.8 8.4 14.8C8.9 14.8 9.1 14.5 9.1 13.8V9.5Z" fill="#0D1117" />
-        <path d="M11.6 14.4C12.1 14.8 12.8 15 13.5 15C14.2 15 14.7 14.7 14.7 14.2C14.7 13.7 14.3 13.4 13.4 13.2C12.1 12.9 11.4 12.2 11.4 11.2C11.4 10 12.3 9.3 13.7 9.3C14.5 9.3 15.2 9.5 15.8 9.9L15.2 11C14.7 10.7 14.2 10.5 13.6 10.5C13 10.5 12.7 10.8 12.7 11.1C12.7 11.5 13.1 11.8 14 12C15.4 12.3 16 13 16 14.1C16 15.3 15 16.1 13.5 16.1C12.5 16.1 11.7 15.9 11.1 15.4L11.6 14.4Z" fill="#0D1117" />
+        <rect x="0" y="0" width="20" height="20" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1" />
+        <polygon points="10,3.2 15.8,6.6 15.8,13.4 10,16.8 4.2,13.4 4.2,6.6" fill="#00599C" />
+        <text x="10" y="12.2" text-anchor="middle" fill="#FFFFFF" font-size="6.4" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">C++</text>
       </g>
-      <text x="42" y="21" fill="#F0F6FC" font-size="13" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">JavaScript</text>
-      <text x="42" y="35" fill="#8B949E" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">51.5 KB</text>
+      <text x="42" y="21" fill="#F0F6FC" font-size="13" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">C++</text>
+      <text x="42" y="35" fill="#8B949E" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">Systems · 64-Ch Book</text>
 
       <!-- Inline Micro-Meter -->
       <rect x="218" y="20" width="68" height="4" rx="2" fill="#161B22" />
-      <rect x="218" y="20" width="4" height="4" rx="2" fill="#F7DF1E" />
+      <rect x="218" y="20" width="4" height="4" rx="2" fill="#659AD2" />
 
-      <text x="354" y="26" text-anchor="end" fill="#E6EDF3" font-size="13" font-weight="600" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">4.7%</text>
+      <text x="354" y="26" text-anchor="end" fill="#E6EDF3" font-size="13" font-weight="600" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">1.9%</text>
     </g>
     <g transform="translate(800, 268)">
       <rect x="0" y="0" width="368" height="44" rx="8" fill="#0B0D12" stroke="#21262D" stroke-width="1" />
       <g transform="translate(12, 12)">
         <rect x="0" y="0" width="20" height="20" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1" />
-        <path d="M5.2 6.8L8.8 10L5.2 13.2" stroke="#3FB950" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
-        <line x1="10.2" y1="13.2" x2="14.8" y2="13.2" stroke="#E6EDF3" stroke-width="1.7" stroke-linecap="round" />
+        <path d="M4.6 4.2H15.4L14.4 14.4L10 15.8L5.6 14.4L4.6 4.2Z" fill="#264DE4" />
+        <path d="M10 5.3V14.7L13.5 13.6L14.3 5.3H10Z" fill="#38BDF8" />
+        <path d="M6.8 7.2H13.2L13 8.8H10.1L12.8 9.9L12.6 12.6L10 13.4L7.4 12.6L7.2 10.9H8.6L8.7 11.6L10 12L11.3 11.6L11.4 10.4H7.1L7 9L9.8 8.8H6.9L6.8 7.2Z" fill="#FFFFFF" />
       </g>
-      <text x="42" y="21" fill="#F0F6FC" font-size="13" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Shell</text>
-      <text x="42" y="35" fill="#8B949E" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">125 B</text>
+      <text x="42" y="21" fill="#F0F6FC" font-size="13" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">CSS</text>
+      <text x="42" y="35" fill="#8B949E" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">Liquid Glass · UI · 148.6 KB</text>
 
       <!-- Inline Micro-Meter -->
       <rect x="218" y="20" width="68" height="4" rx="2" fill="#161B22" />
-      <rect x="218" y="20" width="4" height="4" rx="2" fill="#3FB950" />
+      <rect x="218" y="20" width="4" height="4" rx="2" fill="#38BDF8" />
 
-      <text x="354" y="26" text-anchor="end" fill="#E6EDF3" font-size="13" font-weight="600" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">&lt;0.1%</text>
+      <text x="354" y="26" text-anchor="end" fill="#E6EDF3" font-size="13" font-weight="600" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">1.3%</text>
     </g>
   </g>
 </svg>

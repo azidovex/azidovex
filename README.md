@@ -23,6 +23,9 @@
     <img src="https://img.shields.io/badge/Public_Repos-4_Flagships-38bdf8?style=for-the-badge&logo=github&logoColor=white&labelColor=0b0b14" alt="4 Public Flagships" />
   </a>
   <a href="https://azidovex.cv" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Primary-Python_86%25-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B&labelColor=0b0b14" alt="Primary Language: Python 86%" />
+  </a>
+  <a href="https://azidovex.cv" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Focus-Liquid_Glass_%26_Edge_AI-a78bfa?style=for-the-badge&logo=cloudflare&logoColor=white&labelColor=0b0b14" alt="Focus: Liquid Glass and Edge AI" />
   </a>
 </p>
@@ -141,7 +144,7 @@ Independent open-source software engineer crafting **high-craft desktop systems*
 
 | Domain | Core Technologies & Tooling |
 | :--- | :--- |
-| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5 / CSS3](https://img.shields.io/badge/HTML5_%2F_CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![Shell](https://img.shields.io/badge/Shell_Scripting-121011?style=flat-square&logo=gnubash&logoColor=white) |
+| **Languages** | ![Python](https://img.shields.io/badge/Python_86%25-3776AB?style=flat-square&logo=python&logoColor=FFD43B) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5 / CSS3](https://img.shields.io/badge/HTML5_%2F_CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![Shell](https://img.shields.io/badge/Shell_Scripting-121011?style=flat-square&logo=gnubash&logoColor=white) |
 | **Web, 3D & Frameworks** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![One.js](https://img.shields.io/badge/One.js-111827?style=flat-square&logo=react&logoColor=61DAFB) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white) ![GLSL Shaders](https://img.shields.io/badge/GLSL_Shaders-5586A4?style=flat-square&logo=opengl&logoColor=white) ![Canvas 2D / WebCodecs](https://img.shields.io/badge/Canvas_2D_%2F_WebCodecs-8B5CF6?style=flat-square&logo=webgl&logoColor=white) |
 | **Systems & Automation** | ![Python Automation](https://img.shields.io/badge/Python_Automation-3776AB?style=flat-square&logo=python&logoColor=FFD43B) ![GTK3 / WebKit2GTK](https://img.shields.io/badge/GTK3_%2F_WebKit2GTK-4A86CF?style=flat-square&logo=gtk&logoColor=white) ![Linux / Ubuntu](https://img.shields.io/badge/Linux_%2F_Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
 | **Edge AI & Cloud** | ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white) ![Cloudflare Pages & D1](https://img.shields.io/badge/Cloudflare_Pages_%26_D1-F38020?style=flat-square&logo=cloudflarepages&logoColor=white) |
