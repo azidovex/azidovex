@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" fill="none" role="img" aria-label="azidovex Flagship Open-Source Projects Bento">
+  <defs>
+    <linearGradient id="card-bg" x1="0" y1="0" x2="0" y2="218" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#121218"/>
+      <stop offset="100%" stop-color="#09090D"/>
+    </linearGradient>
+    <linearGradient id="card-rim" x1="0" y1="0" x2="0" y2="218" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.20"/>
+      <stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+    </linearGradient>
+    <radialGradient id="glow-blue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(500 50) scale(220 140)">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-violet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(500 50) scale(220 140)">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-amber" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(500 50) scale(220 140)">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-emerald" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(500 50) scale(220 140)">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip-c">
+      <rect width="588" height="218" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <!-- CARD 01: Safari for Linux -->
+  <g transform="translate(0 0)">
+    <g clip-path="url(#clip-c)">
+      <rect width="588" height="218" rx="22" fill="url(#card-bg)"/>
+      <rect width="588" height="218" fill="url(#glow-blue)"/>
+    </g>
+    <rect x="0.75" y="0.75" width="586.5" height="216.5" rx="21.25" stroke="url(#card-rim)" stroke-width="1.25"/>
+    <rect x="28" y="26" width="4" height="14" rx="2" fill="#3B82F6"/>
+    <text x="40" y="37.5" fill="#93C5FD" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.08em">01 · LINUX LIQUID GLASS BROWSER</text>
+    <text x="28" y="84" fill="#F8F7FA" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.8">Safari for Linux</text>
+    <text x="28" y="114" fill="#A1A1AA" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">Native optical Liquid Glass browser engineered for Linux.</text>
+    <!-- Mini UI Glyph: Liquid Glass Browser Chrome -->
+    <g transform="translate(432 28)">
+      <rect width="128" height="86" rx="14" fill="#0A0D14" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1.25"/>
+      <rect x="10" y="10" width="108" height="18" rx="6" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.75"/>
+      <circle cx="19" cy="19" r="2.2" fill="#F87171"/>
+      <circle cx="27" cy="19" r="2.2" fill="#FBBF24"/>
+      <circle cx="35" cy="19" r="2.2" fill="#34D399"/>
+      <rect x="46" y="16" width="54" height="6" rx="3" fill="#93C5FD" fill-opacity="0.35"/>
+      <rect x="10" y="36" width="66" height="40" rx="8" fill="#3B82F6" fill-opacity="0.14" stroke="#60A5FA" stroke-opacity="0.3" stroke-width="0.75"/>
+      <rect x="82" y="36" width="36" height="40" rx="8" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="0.75"/>
+      <line x1="18" y1="48" x2="58" y2="48" stroke="#E0F2FE" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+      <line x1="18" y1="58" x2="44" y2="58" stroke="#93C5FD" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <!-- Footer Pills + Domain -->
+    <line x1="28" y1="154" x2="560" y2="154" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+      <rect x="28" y="168" width="68" height="26" rx="8" fill="#171A24" stroke="#3B82F6" stroke-opacity="0.28"/>
+      <text x="62" y="185" text-anchor="middle" fill="#BFDBFE">Python</text>
+      <rect x="104" y="168" width="54" height="26" rx="8" fill="#171A24" stroke="#3B82F6" stroke-opacity="0.28"/>
+      <text x="131" y="185" text-anchor="middle" fill="#BFDBFE">GTK3</text>
+      <rect x="166" y="168" width="96" height="26" rx="8" fill="#171A24" stroke="#3B82F6" stroke-opacity="0.28"/>
+      <text x="214" y="185" text-anchor="middle" fill="#BFDBFE">WebKit2GTK</text>
+      <text x="560" y="185" text-anchor="end" fill="#71717A">safari-tahoe-linux.pages.dev</text>
+    </g>
+  </g>
+
+  <!-- CARD 02: AzidovexAI -->
+  <g transform="translate(612 0)">
+    <g clip-path="url(#clip-c)">
+      <rect width="588" height="218" rx="22" fill="url(#card-bg)"/>
+      <rect width="588" height="218" fill="url(#glow-violet)"/>
+    </g>
+    <rect x="0.75" y="0.75" width="586.5" height="216.5" rx="21.25" stroke="url(#card-rim)" stroke-width="1.25"/>
+    <rect x="28" y="26" width="4" height="14" rx="2" fill="#8B5CF6"/>
+    <text x="40" y="37.5" fill="#C4B5FD" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.08em">02 · EDGE AI WORKSPACE</text>
+    <text x="28" y="84" fill="#F8F7FA" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.8">AzidovexAI</text>
+    <text x="28" y="114" fill="#A1A1AA" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">Zero-cold-start AI workspace &amp; canvas at the edge.</text>
+    <!-- Mini UI Glyph: Edge Inference Canvas -->
+    <g transform="translate(432 28)">
+      <rect width="128" height="86" rx="14" fill="#0D0A16" stroke="#8B5CF6" stroke-opacity="0.35" stroke-width="1.25"/>
+      <rect x="12" y="12" width="104" height="38" rx="8" fill="#8B5CF6" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.28" stroke-width="0.75"/>
+      <line x1="22" y1="24" x2="78" y2="24" stroke="#EDE9FE" stroke-opacity="0.65" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="22" y1="33" x2="100" y2="33" stroke="#C4B5FD" stroke-opacity="0.4" stroke-width="2" stroke-linecap="round"/>
+      <line x1="22" y1="41" x2="64" y2="41" stroke="#A78BFA" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round"/>
+      <rect x="12" y="58" width="104" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.75"/>
+      <circle cx="106" cy="66" r="4" fill="#8B5CF6"/>
+      <line x1="22" y1="66" x2="72" y2="66" stroke="#A1A1AA" stroke-opacity="0.5" stroke-width="1.75" stroke-linecap="round"/>
+    </g>
+    <line x1="28" y1="154" x2="560" y2="154" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+      <rect x="28" y="168" width="166" height="26" rx="8" fill="#181426" stroke="#8B5CF6" stroke-opacity="0.28"/>
+      <text x="111" y="185" text-anchor="middle" fill="#DDD6FE">Cloudflare Workers AI</text>
+      <rect x="202" y="168" width="68" height="26" rx="8" fill="#181426" stroke="#8B5CF6" stroke-opacity="0.28"/>
+      <text x="236" y="185" text-anchor="middle" fill="#DDD6FE">Canvas</text>
+      <text x="560" y="185" text-anchor="end" fill="#71717A">ai.azidovex.cyou</text>
+    </g>
+  </g>
+
+  <!-- CARD 03: Platinum Editz -->
+  <g transform="translate(0 242)">
+    <g clip-path="url(#clip-c)">
+      <rect width="588" height="218" rx="22" fill="url(#card-bg)"/>
+      <rect width="588" height="218" fill="url(#glow-amber)"/>
+    </g>
+    <rect x="0.75" y="0.75" width="586.5" height="216.5" rx="21.25" stroke="url(#card-rim)" stroke-width="1.25"/>
+    <rect x="28" y="26" width="4" height="14" rx="2" fill="#F59E0B"/>
+    <text x="40" y="37.5" fill="#FCD34D" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.08em">03 · VIDEO &amp; MOTION TOOLKIT</text>
+    <text x="28" y="84" fill="#F8F7FA" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.8">Platinum Editz</text>
+    <text x="28" y="114" fill="#A1A1AA" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">High-velocity editing toolkit with 65+ transitions &amp; SFX.</text>
+    <!-- Mini UI Glyph: NLE Multi-Track Timeline -->
+    <g transform="translate(432 28)">
+      <rect width="128" height="86" rx="14" fill="#14100A" stroke="#F59E0B" stroke-opacity="0.35" stroke-width="1.25"/>
+      <rect x="12" y="16" width="44" height="14" rx="4" fill="#F59E0B" fill-opacity="0.32" stroke="#FBBF24" stroke-opacity="0.5" stroke-width="0.75"/>
+      <rect x="60" y="16" width="56" height="14" rx="4" fill="#EA580C" fill-opacity="0.32" stroke="#FB923C" stroke-opacity="0.45" stroke-width="0.75"/>
+      <rect x="24" y="36" width="76" height="14" rx="4" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.75"/>
+      <!-- Audio waveform bars -->
+      <path d="M16 68V62M22 71V59M28 67V63M34 73V57M40 69V61M46 66V64M52 72V58M58 68V62M64 74V56M70 69V61M76 67V63M82 71V59M88 68V62M94 72V58M100 66V64M106 70V60M112 67V63" stroke="#F59E0B" stroke-opacity="0.65" stroke-width="2" stroke-linecap="round"/>
+      <!-- Playhead -->
+      <line x1="58" y1="8" x2="58" y2="78" stroke="#FEF3C7" stroke-width="1.5"/>
+      <polygon points="54,8 62,8 58,14" fill="#FEF3C7"/>
+    </g>
+    <line x1="28" y1="154" x2="560" y2="154" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+      <rect x="28" y="168" width="128" height="26" rx="8" fill="#1F1910" stroke="#F59E0B" stroke-opacity="0.28"/>
+      <text x="92" y="185" text-anchor="middle" fill="#FDE68A">65+ Transitions</text>
+      <rect x="164" y="168" width="60" height="26" rx="8" fill="#1F1910" stroke="#F59E0B" stroke-opacity="0.28"/>
+      <text x="194" y="185" text-anchor="middle" fill="#FDE68A">SFX</text>
+      <text x="560" y="185" text-anchor="end" fill="#71717A">edit.azidovex.cyou</text>
+    </g>
+  </g>
+
+  <!-- CARD 04: C++ Syllabus -->
+  <g transform="translate(612 242)">
+    <g clip-path="url(#clip-c)">
+      <rect width="588" height="218" rx="22" fill="url(#card-bg)"/>
+      <rect width="588" height="218" fill="url(#glow-emerald)"/>
+    </g>
+    <rect x="0.75" y="0.75" width="586.5" height="216.5" rx="21.25" stroke="url(#card-rim)" stroke-width="1.25"/>
+    <rect x="28" y="26" width="4" height="14" rx="2" fill="#10B981"/>
+    <text x="40" y="37.5" fill="#6EE7B7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.08em">04 · MODERN C++ CURRICULUM</text>
+    <text x="28" y="84" fill="#F8F7FA" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.8">C++ Syllabus</text>
+    <text x="28" y="114" fill="#A1A1AA" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">Complete 64-chapter C++ engineering book across 6 levels.</text>
+    <!-- Mini UI Glyph: 6-Level Architectural Chapter Matrix -->
+    <g transform="translate(432 28)">
+      <rect width="128" height="86" rx="14" fill="#091410" stroke="#10B981" stroke-opacity="0.35" stroke-width="1.25"/>
+      <rect x="14" y="14" width="30" height="24" rx="5" fill="#10B981" fill-opacity="0.28" stroke="#34D399" stroke-opacity="0.45" stroke-width="0.75"/>
+      <rect x="49" y="14" width="30" height="24" rx="5" fill="#10B981" fill-opacity="0.20" stroke="#34D399" stroke-opacity="0.35" stroke-width="0.75"/>
+      <rect x="84" y="14" width="30" height="24" rx="5" fill="#10B981" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.28" stroke-width="0.75"/>
+      <rect x="14" y="44" width="30" height="24" rx="5" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.75"/>
+      <rect x="49" y="44" width="30" height="24" rx="5" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.75"/>
+      <rect x="84" y="44" width="30" height="24" rx="5" fill="#10B981" fill-opacity="0.35" stroke="#6EE7B7" stroke-opacity="0.6" stroke-width="0.75"/>
+      <text x="29" y="30" text-anchor="middle" fill="#D1FAE5" font-family="ui-monospace, monospace" font-size="9" font-weight="700">L1</text>
+      <text x="64" y="30" text-anchor="middle" fill="#A7F3D0" font-family="ui-monospace, monospace" font-size="9" font-weight="700">L2</text>
+      <text x="99" y="30" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="9" font-weight="700">L3</text>
+      <text x="29" y="60" text-anchor="middle" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="9" font-weight="700">L4</text>
+      <text x="64" y="60" text-anchor="middle" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="9" font-weight="700">L5</text>
+      <text x="99" y="60" text-anchor="middle" fill="#ECFDF5" font-family="ui-monospace, monospace" font-size="9" font-weight="700">L6</text>
+    </g>
+    <line x1="28" y1="154" x2="560" y2="154" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+      <rect x="28" y="168" width="98" height="26" rx="8" fill="#0F1F1A" stroke="#10B981" stroke-opacity="0.28"/>
+      <text x="77" y="185" text-anchor="middle" fill="#A7F3D0">64 Chapters</text>
+      <rect x="134" y="168" width="76" height="26" rx="8" fill="#0F1F1A" stroke="#10B981" stroke-opacity="0.28"/>
+      <text x="172" y="185" text-anchor="middle" fill="#A7F3D0">6 Levels</text>
+      <text x="560" y="185" text-anchor="end" fill="#71717A">cpp-syllabus.pages.dev</text>
+    </g>
+  </g>
+</svg>

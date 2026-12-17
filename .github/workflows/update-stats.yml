@@ -1,0 +1,43 @@
+name: Update Live Profile Telemetry
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-stats
+  cancel-in-progress: true
+
+jobs:
+  update-stats:
+    name: Regenerate Self-Hosted Telemetry SVGs
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Generate live telemetry and activity SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/generate-stats.mjs
+
+      - name: Commit updated SVGs if changed
+        run: |
+          if git diff --quiet assets/live-stats-card.svg assets/activity-graph.svg; then
+            echo "No telemetry changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/live-stats-card.svg assets/activity-graph.svg
+          git commit -m "chore(stats): refresh live GitHub telemetry SVGs"
+          git push

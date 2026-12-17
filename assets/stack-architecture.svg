@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" fill="none" role="img" aria-label="azidovex Engineering Stack and Architecture Map">
+  <defs>
+    <linearGradient id="arch-bg" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0B0F"/>
+      <stop offset="100%" stop-color="#111117"/>
+    </linearGradient>
+    <pattern id="arch-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#FFFFFF" fill-opacity="0.07"/>
+    </pattern>
+    <linearGradient id="col-bg" x1="0" y1="0" x2="0" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#15151C"/>
+      <stop offset="100%" stop-color="#0D0D12"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="260" rx="22" fill="url(#arch-bg)"/>
+  <rect width="1200" height="260" rx="22" fill="url(#arch-dots)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="21.25" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.25"/>
+
+  <!-- Header Bar -->
+  <g transform="translate(30 18) scale(0.375)">
+    <path d="M7 50L19 14H26L33 35H26L22.5 24.5L14 50H7Z" fill="#F8F7FA"/>
+    <path d="M20.83 43H28.67L31 50H18.5L20.83 43Z" fill="#F8F7FA"/>
+    <path d="M32 14H57V21L44 43H57V50H36V43L49 21H34.33L32 14Z" fill="#F8F7FA"/>
+  </g>
+  <text x="64" y="34" fill="#E4E4E7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.1em">ENGINEERING STACK &amp; ARCHITECTURE</text>
+  <text x="1166" y="34" text-anchor="end" fill="#71717A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.04em">SYSTEMS · EDGE · MOTION · TOOLING</text>
+  <line x1="32" y1="48" x2="1168" y2="48" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+
+  <!-- Column 1: Systems & Desktop -->
+  <g transform="translate(32 64)">
+    <rect width="268" height="172" rx="14" fill="url(#col-bg)" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+    <rect x="18" y="0" width="52" height="2.5" rx="1.25" fill="#3B82F6"/>
+    <text x="18" y="32" fill="#F8F7FA" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Systems &amp; Desktop</text>
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#A1A1AA">
+      <circle cx="24" cy="60" r="3" fill="#3B82F6"/><text x="36" y="64" fill="#D4D4D8">Linux Desktop / GTK3</text>
+      <circle cx="24" cy="88" r="3" fill="#3B82F6" fill-opacity="0.75"/><text x="36" y="92">WebKit2GTK Engine</text>
+      <circle cx="24" cy="116" r="3" fill="#3B82F6" fill-opacity="0.55"/><text x="36" y="120">Modern C++20 Systems</text>
+      <circle cx="24" cy="144" r="3" fill="#3B82F6" fill-opacity="0.38"/><text x="36" y="148">POSIX &amp; Shell Tooling</text>
+    </g>
+  </g>
+
+  <!-- Column 2: Edge & Web -->
+  <g transform="translate(322 64)">
+    <rect width="268" height="172" rx="14" fill="url(#col-bg)" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+    <rect x="18" y="0" width="52" height="2.5" rx="1.25" fill="#8B5CF6"/>
+    <text x="18" y="32" fill="#F8F7FA" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Edge &amp; Web</text>
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#A1A1AA">
+      <circle cx="24" cy="60" r="3" fill="#8B5CF6"/><text x="36" y="64" fill="#D4D4D8">Cloudflare Workers AI</text>
+      <circle cx="24" cy="88" r="3" fill="#8B5CF6" fill-opacity="0.75"/><text x="36" y="92">Cloudflare Pages &amp; KV</text>
+      <circle cx="24" cy="116" r="3" fill="#8B5CF6" fill-opacity="0.55"/><text x="36" y="120">Astro &amp; TypeScript</text>
+      <circle cx="24" cy="144" r="3" fill="#8B5CF6" fill-opacity="0.38"/><text x="36" y="148">Optical CSS &amp; SVG</text>
+    </g>
+  </g>
+
+  <!-- Column 3: Creative & Motion -->
+  <g transform="translate(612 64)">
+    <rect width="268" height="172" rx="14" fill="url(#col-bg)" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+    <rect x="18" y="0" width="52" height="2.5" rx="1.25" fill="#F59E0B"/>
+    <text x="18" y="32" fill="#F8F7FA" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Creative &amp; Motion</text>
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#A1A1AA">
+      <circle cx="24" cy="60" r="3" fill="#F59E0B"/><text x="36" y="64" fill="#D4D4D8">Optical Liquid Glass</text>
+      <circle cx="24" cy="88" r="3" fill="#F59E0B" fill-opacity="0.75"/><text x="36" y="92">HTML5 Canvas &amp; Shaders</text>
+      <circle cx="24" cy="116" r="3" fill="#F59E0B" fill-opacity="0.55"/><text x="36" y="120">65+ Video Transitions</text>
+      <circle cx="24" cy="144" r="3" fill="#F59E0B" fill-opacity="0.38"/><text x="36" y="148">Sound Design &amp; SFX</text>
+    </g>
+  </g>
+
+  <!-- Column 4: Languages & Tooling -->
+  <g transform="translate(902 64)">
+    <rect width="266" height="172" rx="14" fill="url(#col-bg)" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+    <rect x="18" y="0" width="52" height="2.5" rx="1.25" fill="#10B981"/>
+    <text x="18" y="32" fill="#F8F7FA" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Languages &amp; Tooling</text>
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#A1A1AA">
+      <circle cx="24" cy="60" r="3" fill="#10B981"/><text x="36" y="64" fill="#D4D4D8">TypeScript · Python</text>
+      <circle cx="24" cy="88" r="3" fill="#10B981" fill-opacity="0.75"/><text x="36" y="92">C++ · JavaScript · CSS</text>
+      <circle cx="24" cy="116" r="3" fill="#10B981" fill-opacity="0.55"/><text x="36" y="120">Git · GitHub Actions</text>
+      <circle cx="24" cy="144" r="3" fill="#10B981" fill-opacity="0.38"/><text x="36" y="148">Open-Source Engineering</text>
+    </g>
+  </g>
+</svg>

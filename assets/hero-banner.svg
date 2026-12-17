@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" fill="none" role="img" aria-label="azidovex — Open-Source Developer · Systems, Liquid Glass and Edge AI">
+  <defs>
+    <clipPath id="hero-clip">
+      <rect width="1200" height="340" rx="24"/>
+    </clipPath>
+    <linearGradient id="hero-bg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="55%" stop-color="#0D0C14"/>
+      <stop offset="100%" stop-color="#120E18"/>
+    </linearGradient>
+    <pattern id="hero-grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" stroke="#FFFFFF" stroke-opacity="0.032" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="contour-violet" x1="560" y1="40" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.52"/>
+      <stop offset="55%" stop-color="#4C1D95" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="contour-sunset" x1="660" y1="120" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.72"/>
+      <stop offset="48%" stop-color="#EA580C" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#7C2D12" stop-opacity="0.24"/>
+    </linearGradient>
+    <linearGradient id="contour-gold-line" x1="580" y1="260" x2="1200" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#FDE68A" stop-opacity="0.55"/>
+      <stop offset="75%" stop-color="#FB923C" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="glass-slab-bg" x1="1034" y1="52" x2="1034" y2="288" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#181722" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#0A0A0F" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="glass-slab-rim" x1="918" y1="52" x2="1150" y2="288" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#FDE68A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="52%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="slab-clip">
+      <rect x="918" y="52" width="232" height="236" rx="36"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#hero-clip)">
+    <!-- Base Obsidian & Architectural Grid -->
+    <rect width="1200" height="340" fill="url(#hero-bg)"/>
+    <rect width="1200" height="340" fill="url(#hero-grid)"/>
+
+    <!-- Deep Violet + Sunset-Orange + Gold Liquid Glass Contours -->
+    <path d="M520 340C650 230 780 250 930 140C1040 58 1125 62 1200 18V340H520Z" fill="url(#contour-violet)"/>
+    <path d="M620 340C745 265 865 280 1005 182C1090 122 1150 118 1200 94V340H620Z" fill="url(#contour-sunset)"/>
+
+    <!-- Specular Optical Contour Hairlines with Subtle Shimmer -->
+    <path d="M540 315C680 220 805 238 955 135C1055 66 1132 68 1200 34" stroke="url(#contour-gold-line)" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.45;0.95;0.45" dur="7s" repeatCount="indefinite"/>
+    </path>
+    <path d="M595 340C735 250 855 268 1000 172C1090 112 1150 112 1200 84" stroke="#FFFBEB" stroke-opacity="0.28" stroke-width="1.25">
+      <animate attributeName="stroke-opacity" values="0.22;0.52;0.22" dur="9s" repeatCount="indefinite"/>
+    </path>
+    <path d="M685 340C810 278 920 290 1055 210C1125 168 1168 164 1200 146" stroke="#FDE68A" stroke-opacity="0.22" stroke-width="1"/>
+
+    <!-- Top-Left Domain Pill -->
+    <rect x="64" y="44" width="166" height="34" rx="17" fill="#13131A" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+    <circle cx="85" cy="61" r="4" fill="#10B981">
+      <animate attributeName="opacity" values="1;0.45;1" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="100" y="65.5" fill="#E4E4E7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.02em">azidovex.cv</text>
+
+    <!-- Editorial Hero Typography -->
+    <text x="62" y="162" fill="#F8F7FA" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="74" font-weight="800" letter-spacing="-3">azidovex</text>
+    <text x="64" y="208" fill="#D4D4D8" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="-0.3">Open-Source Developer · Systems, Liquid Glass &amp; Edge AI</text>
+
+    <!-- Capability Pills -->
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500">
+      <rect x="64" y="246" width="154" height="32" rx="10" fill="#14141B" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+      <text x="141" y="266.5" text-anchor="middle" fill="#D4D4D8">Linux Desktop</text>
+
+      <rect x="230" y="246" width="184" height="32" rx="10" fill="#14141B" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+      <text x="322" y="266.5" text-anchor="middle" fill="#D4D4D8">Cloudflare Workers AI</text>
+
+      <rect x="426" y="246" width="142" height="32" rx="10" fill="#14141B" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+      <text x="497" y="266.5" text-anchor="middle" fill="#D4D4D8">Video &amp; C++</text>
+    </g>
+
+    <!-- Right Liquid Glass Emblem Slab -->
+    <rect x="918" y="52" width="232" height="236" rx="36" fill="url(#glass-slab-bg)" stroke="url(#glass-slab-rim)" stroke-width="1.5"/>
+
+    <!-- Animated Specular Light Sheen inside Glass Slab -->
+    <g clip-path="url(#slab-clip)">
+      <rect x="760" y="20" width="160" height="300" fill="url(#sheen)" transform="rotate(18 840 170)">
+        <animateTransform attributeName="transform" type="translate" from="-120 0" to="520 0" dur="8s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Corner Architectural Registration Ticks -->
+    <path d="M944 86V78H952M1124 86V78H1116M944 254V262H952M1124 254V262H1116" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.25" stroke-linecap="square"/>
+
+    <!-- Exact Interlocking Geometric AZ Monogram -->
+    <g transform="translate(944 80) scale(2.8125)">
+      <path d="M7 50L19 14H26L33 35H26L22.5 24.5L14 50H7Z" fill="#F8F7FA"/>
+      <path d="M20.83 43H28.67L31 50H18.5L20.83 43Z" fill="#F8F7FA"/>
+      <path d="M32 14H57V21L44 43H57V50H36V43L49 21H34.33L32 14Z" fill="#F8F7FA"/>
+    </g>
+  </g>
+
+  <!-- Crisp Outer 1px Specular Frame -->
+  <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="23.25" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+</svg>
