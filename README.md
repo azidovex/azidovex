@@ -38,22 +38,22 @@ Independent open-source software engineer crafting **high-craft desktop systems*
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Optical Liquid Glass</h3>
-      <p>Translucent refraction surfaces, multi-layered obsidian depth, specular hairline borders, and tactile motion physics designed to feel native across both desktop and web.</p>
+      <h3>Optical Liquid Glass &amp; 3D WebGL</h3>
+      <p>Translucent refraction surfaces, multi-layered obsidian depth, and interactive 3D web experiences built with <strong>Three.js</strong>, <strong>GLSL Shaders</strong>, <strong>Next.js</strong>, and <strong>One.js</strong>.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>Linux Desktop Systems</h3>
-      <p>Bridging macOS-grade visual craft with open-source Linux runtimes using <strong>Python</strong>, <strong>GTK 3</strong>, and <strong>WebKit2GTK 2.52</strong> — zero Electron bloat, native hardware compositing.</p>
+      <h3>Linux Desktop Systems &amp; Python Automation</h3>
+      <p>Bridging macOS-grade visual craft with Linux runtimes via <strong>Python</strong>, <strong>GTK 3</strong>, and <strong>WebKit2GTK 2.52</strong> — alongside resilient <strong>Python Automation</strong> pipelines, bots, and CLI tooling.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Edge AI &amp; Interactive Canvas</h3>
-      <p>Building fast, free, globally distributed AI applications powered by <strong>Cloudflare Workers AI</strong>, streaming inference pipelines, and live side-by-side interactive Canvas workspaces.</p>
+      <h3>Edge AI &amp; Full-Stack Web</h3>
+      <p>Building fast, free, globally distributed AI applications powered by <strong>Cloudflare Workers AI</strong>, <strong>Cloudflare Pages &amp; D1</strong>, <strong>Next.js</strong>, and <strong>Astro</strong> with live Canvas workspaces.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>Motion &amp; Video Tooling</h3>
-      <p>Browser-native video editing engines, real-time transition compositors (65+ transitions &amp; curated SFX), and structured technical web books built with <strong>TypeScript</strong> and <strong>Astro</strong>.</p>
+      <h3>Motion, Video &amp; Systems Tooling</h3>
+      <p>Browser-native video editing engines (65+ transitions &amp; curated SFX), structured <strong>C++</strong> technical web books, and precision <strong>TypeScript</strong> developer tools.</p>
     </td>
   </tr>
 </table>
@@ -141,10 +141,10 @@ Independent open-source software engineer crafting **high-craft desktop systems*
 
 | Domain | Core Technologies & Tooling |
 | :--- | :--- |
-| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Shell](https://img.shields.io/badge/Shell_Scripting-121011?style=flat-square&logo=gnubash&logoColor=white) |
-| **Desktop & Systems** | ![GTK3 / WebKit2GTK](https://img.shields.io/badge/GTK3_%2F_WebKit2GTK-4A86CF?style=flat-square&logo=gtk&logoColor=white) ![Linux / Ubuntu](https://img.shields.io/badge/Linux_%2F_Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white) |
-| **Web & Edge AI** | ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white) ![HTML5 / CSS3](https://img.shields.io/badge/HTML5_%2F_CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
-| **Creative & Automation** | ![Canvas 2D / WebCodecs](https://img.shields.io/badge/Canvas_2D_%2F_WebCodecs-8B5CF6?style=flat-square&logo=webgl&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5 / CSS3](https://img.shields.io/badge/HTML5_%2F_CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![Shell](https://img.shields.io/badge/Shell_Scripting-121011?style=flat-square&logo=gnubash&logoColor=white) |
+| **Web, 3D & Frameworks** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![One.js](https://img.shields.io/badge/One.js-111827?style=flat-square&logo=react&logoColor=61DAFB) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white) ![GLSL Shaders](https://img.shields.io/badge/GLSL_Shaders-5586A4?style=flat-square&logo=opengl&logoColor=white) ![Canvas 2D / WebCodecs](https://img.shields.io/badge/Canvas_2D_%2F_WebCodecs-8B5CF6?style=flat-square&logo=webgl&logoColor=white) |
+| **Systems & Automation** | ![Python Automation](https://img.shields.io/badge/Python_Automation-3776AB?style=flat-square&logo=python&logoColor=FFD43B) ![GTK3 / WebKit2GTK](https://img.shields.io/badge/GTK3_%2F_WebKit2GTK-4A86CF?style=flat-square&logo=gtk&logoColor=white) ![Linux / Ubuntu](https://img.shields.io/badge/Linux_%2F_Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+| **Edge AI & Cloud** | ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white) ![Cloudflare Pages & D1](https://img.shields.io/badge/Cloudflare_Pages_%26_D1-F38020?style=flat-square&logo=cloudflarepages&logoColor=white) |
 
 ---
 

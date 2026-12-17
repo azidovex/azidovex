@@ -1,81 +1,223 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" fill="none" role="img" aria-label="azidovex Engineering Stack and Architecture Map">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="368" viewBox="0 0 1200 368" fill="none" role="img" aria-label="azidovex Engineering Stack and Architecture — Next.js, One.js, Three.js, Astro, GLSL Shaders, TypeScript, JavaScript, Python, C++, CSS, Cloudflare Workers AI, Cloudflare Pages and D1, Python Automation, GTK 3, WebKit2GTK">
   <defs>
-    <linearGradient id="arch-bg" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B0B0F"/>
-      <stop offset="100%" stop-color="#111117"/>
+    <linearGradient id="sa-bg" x1="0" y1="0" x2="1200" y2="368" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="100%" stop-color="#0D1117"/>
     </linearGradient>
-    <pattern id="arch-dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="0.8" fill="#FFFFFF" fill-opacity="0.07"/>
+    <pattern id="sa-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="1"/>
     </pattern>
-    <linearGradient id="col-bg" x1="0" y1="0" x2="0" y2="176" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#15151C"/>
-      <stop offset="100%" stop-color="#0D0D12"/>
-    </linearGradient>
   </defs>
 
-  <rect width="1200" height="260" rx="22" fill="url(#arch-bg)"/>
-  <rect width="1200" height="260" rx="22" fill="url(#arch-dots)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="21.25" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.25"/>
+  <!-- Base Obsidian Canvas & Subtle Technical Grid -->
+  <rect width="1200" height="368" rx="18" fill="url(#sa-bg)"/>
+  <rect width="1200" height="368" rx="18" fill="url(#sa-grid)"/>
+  <rect x="0.5" y="0.5" width="1199" height="367" rx="17.5" stroke="#21262D" stroke-width="1"/>
 
-  <!-- Header Bar -->
-  <g transform="translate(30 18) scale(0.375)">
-    <path d="M7 50L19 14H26L33 35H26L22.5 24.5L14 50H7Z" fill="#F8F7FA"/>
-    <path d="M20.83 43H28.67L31 50H18.5L20.83 43Z" fill="#F8F7FA"/>
-    <path d="M32 14H57V21L44 43H57V50H36V43L49 21H34.33L32 14Z" fill="#F8F7FA"/>
+  <!-- Top Architectural Header Bar -->
+  <g transform="translate(28 16) scale(0.375)">
+    <path d="M7 50L19 14H26L33 35H26L22.5 24.5L14 50H7Z" fill="#F0F6FC"/>
+    <path d="M20.83 43H28.67L31 50H18.5L20.83 43Z" fill="#F0F6FC"/>
+    <path d="M32 14H57V21L44 43H57V50H36V43L49 21H34.33L32 14Z" fill="#F0F6FC"/>
   </g>
-  <text x="64" y="34" fill="#E4E4E7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.1em">ENGINEERING STACK &amp; ARCHITECTURE</text>
-  <text x="1166" y="34" text-anchor="end" fill="#71717A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.04em">SYSTEMS · EDGE · MOTION · TOOLING</text>
-  <line x1="32" y1="48" x2="1168" y2="48" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+  <text x="60" y="32" fill="#F0F6FC" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.08em">ENGINEERING STACK &amp; ARCHITECTURE</text>
+  <text x="1172" y="32" text-anchor="end" fill="#7D8590" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.05em">15 CORE TECHNOLOGIES · WEB · 3D · EDGE · LINUX</text>
+  <line x1="0" y1="52" x2="1200" y2="52" stroke="#21262D" stroke-width="1"/>
 
-  <!-- Column 1: Systems & Desktop -->
-  <g transform="translate(32 64)">
-    <rect width="268" height="172" rx="14" fill="url(#col-bg)" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
-    <rect x="18" y="0" width="52" height="2.5" rx="1.25" fill="#3B82F6"/>
-    <text x="18" y="32" fill="#F8F7FA" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Systems &amp; Desktop</text>
-    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#A1A1AA">
-      <circle cx="24" cy="60" r="3" fill="#3B82F6"/><text x="36" y="64" fill="#D4D4D8">Linux Desktop / GTK3</text>
-      <circle cx="24" cy="88" r="3" fill="#3B82F6" fill-opacity="0.75"/><text x="36" y="92">WebKit2GTK Engine</text>
-      <circle cx="24" cy="116" r="3" fill="#3B82F6" fill-opacity="0.55"/><text x="36" y="120">Modern C++20 Systems</text>
-      <circle cx="24" cy="144" r="3" fill="#3B82F6" fill-opacity="0.38"/><text x="36" y="148">POSIX &amp; Shell Tooling</text>
+  <!-- =================================================================== -->
+  <!-- COLUMN 1: WEB, FRAMEWORKS & 3D (x=28, w=368)                        -->
+  <!-- =================================================================== -->
+  <g transform="translate(28 68)">
+    <rect x="0" y="2" width="3" height="12" rx="1.5" fill="#A78BFA"/>
+    <text x="11" y="12.5" fill="#C9D1D9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.08em">01 · WEB, FRAMEWORKS &amp; 3D</text>
+
+    <!-- 1. Next.js -->
+    <g transform="translate(0 24)">
+      <rect width="368" height="46" rx="10" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+      <rect x="10" y="10" width="26" height="26" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <!-- Next.js Geometric Mark -->
+      <circle cx="23" cy="23" r="8.5" fill="#F0F6FC"/>
+      <path d="M19.5 27V18.8L27.8 29.2" stroke="#09090B" stroke-width="1.8" stroke-linecap="square"/>
+      <line x1="26.5" y1="18.5" x2="26.5" y2="24.5" stroke="#09090B" stroke-width="1.8"/>
+      <text x="46" y="27.5" fill="#F0F6FC" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Next.js</text>
+      <text x="354" y="27" text-anchor="end" fill="#7D8590" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">App Router · SSR</text>
+    </g>
+
+    <!-- 2. One.js -->
+    <g transform="translate(0 78)">
+      <rect width="368" height="46" rx="10" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+      <rect x="10" y="10" width="26" height="26" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <!-- One.js Geometric Monolith "1" -->
+      <rect x="15.5" y="15.5" width="15" height="15" rx="4" fill="#F59E0B" fill-opacity="0.16" stroke="#F59E0B" stroke-width="1.25"/>
+      <path d="M21 20.5L23.5 18.5V27.5" stroke="#FCD34D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="46" y="27.5" fill="#F0F6FC" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">One.js</text>
+      <text x="354" y="27" text-anchor="end" fill="#7D8590" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Universal React</text>
+    </g>
+
+    <!-- 3. Three.js -->
+    <g transform="translate(0 132)">
+      <rect width="368" height="46" rx="10" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+      <rect x="10" y="10" width="26" height="26" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <!-- Three.js Nested Wireframe Triangle -->
+      <polygon points="16,29.5 23,15.5 30,29.5" stroke="#E2E8F0" stroke-width="1.35" stroke-linejoin="round"/>
+      <polygon points="19.5,22.5 26.5,22.5 23,29.5" stroke="#A78BFA" stroke-width="1.15" stroke-linejoin="round"/>
+      <text x="46" y="27.5" fill="#F0F6FC" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Three.js</text>
+      <text x="354" y="27" text-anchor="end" fill="#7D8590" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">3D · WebGL</text>
+    </g>
+
+    <!-- 4. Astro -->
+    <g transform="translate(0 186)">
+      <rect width="368" height="46" rx="10" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+      <rect x="10" y="10" width="26" height="26" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <!-- Astro Geometric A-Thrust Mark -->
+      <path d="M17.5 28L21.5 16H24.5L28.5 28H25.7L23 19.6L20.3 28H17.5Z" fill="#F0F6FC"/>
+      <path d="M21 28.5C21.5 30.5 24.5 30.5 25 28.5C24 29.2 22 29.2 21 28.5Z" fill="#FF5D01"/>
+      <text x="46" y="27.5" fill="#F0F6FC" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Astro</text>
+      <text x="354" y="27" text-anchor="end" fill="#7D8590" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Islands · Zero-JS</text>
+    </g>
+
+    <!-- 5. GLSL Shaders -->
+    <g transform="translate(0 240)">
+      <rect width="368" height="46" rx="10" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+      <rect x="10" y="10" width="26" height="26" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <!-- GLSL Optical Refraction Prism -->
+      <polygon points="23,15 30.5,23 23,31 15.5,23" stroke="#38BDF8" stroke-width="1.35" stroke-linejoin="round"/>
+      <line x1="23" y1="15" x2="23" y2="31" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1"/>
+      <line x1="15.5" y1="23" x2="30.5" y2="23" stroke="#A78BFA" stroke-opacity="0.65" stroke-width="1"/>
+      <text x="46" y="27.5" fill="#F0F6FC" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">GLSL Shaders</text>
+      <text x="354" y="27" text-anchor="end" fill="#7D8590" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Liquid Glass · GPU</text>
     </g>
   </g>
 
-  <!-- Column 2: Edge & Web -->
-  <g transform="translate(322 64)">
-    <rect width="268" height="172" rx="14" fill="url(#col-bg)" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
-    <rect x="18" y="0" width="52" height="2.5" rx="1.25" fill="#8B5CF6"/>
-    <text x="18" y="32" fill="#F8F7FA" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Edge &amp; Web</text>
-    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#A1A1AA">
-      <circle cx="24" cy="60" r="3" fill="#8B5CF6"/><text x="36" y="64" fill="#D4D4D8">Cloudflare Workers AI</text>
-      <circle cx="24" cy="88" r="3" fill="#8B5CF6" fill-opacity="0.75"/><text x="36" y="92">Cloudflare Pages &amp; KV</text>
-      <circle cx="24" cy="116" r="3" fill="#8B5CF6" fill-opacity="0.55"/><text x="36" y="120">Astro &amp; TypeScript</text>
-      <circle cx="24" cy="144" r="3" fill="#8B5CF6" fill-opacity="0.38"/><text x="36" y="148">Optical CSS &amp; SVG</text>
+  <!-- =================================================================== -->
+  <!-- COLUMN 2: LANGUAGES & STYLING (x=416, w=368)                        -->
+  <!-- =================================================================== -->
+  <g transform="translate(416 68)">
+    <rect x="0" y="2" width="3" height="12" rx="1.5" fill="#3B82F6"/>
+    <text x="11" y="12.5" fill="#C9D1D9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.08em">02 · CORE LANGUAGES &amp; STYLING</text>
+
+    <!-- 6. TypeScript -->
+    <g transform="translate(0 24)">
+      <rect width="368" height="46" rx="10" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+      <rect x="10" y="10" width="26" height="26" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <!-- TypeScript Square Badge -->
+      <rect x="15" y="15" width="16" height="16" rx="3" fill="#3178C6"/>
+      <text x="23" y="26.5" text-anchor="middle" fill="#FFFFFF" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-size="8.5" font-weight="800">TS</text>
+      <text x="46" y="27.5" fill="#F0F6FC" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">TypeScript</text>
+      <text x="354" y="27" text-anchor="end" fill="#7D8590" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Strict Types · Apps</text>
+    </g>
+
+    <!-- 7. JavaScript -->
+    <g transform="translate(0 78)">
+      <rect width="368" height="46" rx="10" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+      <rect x="10" y="10" width="26" height="26" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <!-- JavaScript Square Badge -->
+      <rect x="15" y="15" width="16" height="16" rx="3" fill="#F7DF1E"/>
+      <text x="23" y="26.5" text-anchor="middle" fill="#09090B" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-size="8.5" font-weight="800">JS</text>
+      <text x="46" y="27.5" fill="#F0F6FC" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">JavaScript</text>
+      <text x="354" y="27" text-anchor="end" fill="#7D8590" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">ES2024 · Node · Edge</text>
+    </g>
+
+    <!-- 8. Python -->
+    <g transform="translate(0 132)">
+      <rect width="368" height="46" rx="10" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+      <rect x="10" y="10" width="26" height="26" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <!-- Python Interlocking Blue/Gold Geometric Mark -->
+      <path d="M22.8 15.5C19.8 15.5 19.5 16.8 19.5 18.2V20H23.2V20.8H17.8C16.4 20.8 15.5 21.8 15.5 23.4C15.5 25 16.4 25.8 17.8 25.8H19V23.8C19 22.3 20.2 21.2 21.8 21.2H25.2C26.2 21.2 27 20.4 27 19.4V17.4C27 16.2 25.8 15.5 22.8 15.5Z" fill="#3776AB"/>
+      <circle cx="21" cy="17.8" r="0.9" fill="#0D1117"/>
+      <path d="M23.2 30.5C26.2 30.5 26.5 29.2 26.5 27.8V26H22.8V25.2H28.2C29.6 25.2 30.5 24.2 30.5 22.6C30.5 21 29.6 20.2 28.2 20.2H27V22.2C27 23.7 25.8 24.8 24.2 24.8H20.8C19.8 24.8 19 25.6 19 26.6V28.6C19 29.8 20.2 30.5 23.2 30.5Z" fill="#FFD43B"/>
+      <circle cx="25" cy="28.2" r="0.9" fill="#0D1117"/>
+      <text x="46" y="27.5" fill="#F0F6FC" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Python</text>
+      <text x="354" y="27" text-anchor="end" fill="#7D8590" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Systems · Scripting</text>
+    </g>
+
+    <!-- 9. C++ -->
+    <g transform="translate(0 186)">
+      <rect width="368" height="46" rx="10" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+      <rect x="10" y="10" width="26" height="26" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <!-- C++ Hexagonal Emblem -->
+      <polygon points="23,14.5 30.2,18.7 30.2,27.3 23,31.5 15.8,27.3 15.8,18.7" fill="#00599C"/>
+      <text x="23" y="25.8" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="7.5" font-weight="700">C++</text>
+      <text x="46" y="27.5" fill="#F0F6FC" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">C++</text>
+      <text x="354" y="27" text-anchor="end" fill="#7D8590" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">C++20 · 64-Ch Book</text>
+    </g>
+
+    <!-- 10. CSS -->
+    <g transform="translate(0 240)">
+      <rect width="368" height="46" rx="10" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+      <rect x="10" y="10" width="26" height="26" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <!-- CSS Geometric Shield Badge -->
+      <path d="M16 15.5H30L28.7 28.5L23 30.5L17.3 28.5L16 15.5Z" fill="#264DE4"/>
+      <path d="M19 19H27L26.6 22H19.4M26.5 23.8L26.2 26.5L23 27.6L19.8 26.5" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="46" y="27.5" fill="#F0F6FC" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">CSS</text>
+      <text x="354" y="27" text-anchor="end" fill="#7D8590" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Optical UI · Motion</text>
     </g>
   </g>
 
-  <!-- Column 3: Creative & Motion -->
-  <g transform="translate(612 64)">
-    <rect width="268" height="172" rx="14" fill="url(#col-bg)" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
-    <rect x="18" y="0" width="52" height="2.5" rx="1.25" fill="#F59E0B"/>
-    <text x="18" y="32" fill="#F8F7FA" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Creative &amp; Motion</text>
-    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#A1A1AA">
-      <circle cx="24" cy="60" r="3" fill="#F59E0B"/><text x="36" y="64" fill="#D4D4D8">Optical Liquid Glass</text>
-      <circle cx="24" cy="88" r="3" fill="#F59E0B" fill-opacity="0.75"/><text x="36" y="92">HTML5 Canvas &amp; Shaders</text>
-      <circle cx="24" cy="116" r="3" fill="#F59E0B" fill-opacity="0.55"/><text x="36" y="120">65+ Video Transitions</text>
-      <circle cx="24" cy="144" r="3" fill="#F59E0B" fill-opacity="0.38"/><text x="36" y="148">Sound Design &amp; SFX</text>
-    </g>
-  </g>
+  <!-- =================================================================== -->
+  <!-- COLUMN 3: EDGE CLOUD, AUTOMATION & LINUX (x=804, w=368)             -->
+  <!-- =================================================================== -->
+  <g transform="translate(804 68)">
+    <rect x="0" y="2" width="3" height="12" rx="1.5" fill="#F59E0B"/>
+    <text x="11" y="12.5" fill="#C9D1D9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.08em">03 · EDGE, AUTOMATION &amp; LINUX</text>
 
-  <!-- Column 4: Languages & Tooling -->
-  <g transform="translate(902 64)">
-    <rect width="266" height="172" rx="14" fill="url(#col-bg)" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
-    <rect x="18" y="0" width="52" height="2.5" rx="1.25" fill="#10B981"/>
-    <text x="18" y="32" fill="#F8F7FA" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Languages &amp; Tooling</text>
-    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#A1A1AA">
-      <circle cx="24" cy="60" r="3" fill="#10B981"/><text x="36" y="64" fill="#D4D4D8">TypeScript · Python</text>
-      <circle cx="24" cy="88" r="3" fill="#10B981" fill-opacity="0.75"/><text x="36" y="92">C++ · JavaScript · CSS</text>
-      <circle cx="24" cy="116" r="3" fill="#10B981" fill-opacity="0.55"/><text x="36" y="120">Git · GitHub Actions</text>
-      <circle cx="24" cy="144" r="3" fill="#10B981" fill-opacity="0.38"/><text x="36" y="148">Open-Source Engineering</text>
+    <!-- 11. Cloudflare Workers AI -->
+    <g transform="translate(0 24)">
+      <rect width="368" height="46" rx="10" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+      <rect x="10" y="10" width="26" height="26" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <!-- Cloudflare Workers Chevron Bolt -->
+      <path d="M16.5 26.5C15.7 26.5 15 25.8 15 25C15 24.3 15.5 23.7 16.2 23.5C16.5 20.6 18.9 18.5 21.8 18.5C24.2 18.5 26.3 20 27.1 22.1C27.5 22 27.9 22 28.3 22.1C29.8 22.4 30.8 23.7 30.8 25.1C30.8 25.9 30.1 26.5 29.3 26.5H16.5Z" fill="#F38020"/>
+      <text x="46" y="27.5" fill="#F0F6FC" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Cloudflare Workers AI</text>
+      <text x="354" y="27" text-anchor="end" fill="#7D8590" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Edge Inference</text>
+    </g>
+
+    <!-- 12. Cloudflare Pages & D1 -->
+    <g transform="translate(0 78)">
+      <rect width="368" height="46" rx="10" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+      <rect x="10" y="10" width="26" height="26" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <!-- Edge Database / D1 Cylinder Stack -->
+      <ellipse cx="23" cy="18" rx="6.5" ry="2.4" stroke="#FB923C" stroke-width="1.35"/>
+      <path d="M16.5 18V23C16.5 24.3 19.4 25.4 23 25.4C26.6 25.4 29.5 24.3 29.5 23V18" stroke="#FB923C" stroke-width="1.35"/>
+      <path d="M16.5 23V27.6C16.5 28.9 19.4 30 23 30C26.6 30 29.5 28.9 29.5 27.6V23" stroke="#FB923C" stroke-opacity="0.7" stroke-width="1.35"/>
+      <text x="46" y="27.5" fill="#F0F6FC" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Cloudflare Pages &amp; D1</text>
+      <text x="354" y="27" text-anchor="end" fill="#7D8590" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Global Edge · SQL</text>
+    </g>
+
+    <!-- 13. Python Automation -->
+    <g transform="translate(0 132)">
+      <rect width="368" height="46" rx="10" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+      <rect x="10" y="10" width="26" height="26" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <!-- Automation Pipeline Graph Nodes -->
+      <circle cx="17.5" cy="23" r="2.3" fill="#34D399"/>
+      <circle cx="28.5" cy="18.5" r="2.3" fill="#60A5FA"/>
+      <circle cx="28.5" cy="27.5" r="2.3" fill="#FBBF24"/>
+      <path d="M19.8 22.1L26.2 19.4M19.8 23.9L26.2 26.6" stroke="#94A3B8" stroke-width="1.35"/>
+      <text x="46" y="27.5" fill="#F0F6FC" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Python Automation</text>
+      <text x="354" y="27" text-anchor="end" fill="#7D8590" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Pipelines · Bots</text>
+    </g>
+
+    <!-- 14. GTK 3 -->
+    <g transform="translate(0 186)">
+      <rect width="368" height="46" rx="10" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+      <rect x="10" y="10" width="26" height="26" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <!-- GTK Isometric Tri-Color Cube -->
+      <polygon points="23,15 30,19 23,23 16,19" fill="#4ADE80"/>
+      <polygon points="16,19 23,23 23,31 16,27" fill="#F87171"/>
+      <polygon points="30,19 23,23 23,31 30,27" fill="#60A5FA"/>
+      <text x="46" y="27.5" fill="#F0F6FC" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">GTK 3</text>
+      <text x="354" y="27" text-anchor="end" fill="#7D8590" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Native Linux UI</text>
+    </g>
+
+    <!-- 15. WebKit2GTK -->
+    <g transform="translate(0 240)">
+      <rect width="368" height="46" rx="10" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+      <rect x="10" y="10" width="26" height="26" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <!-- WebKit2GTK Compass / Engine Aperture -->
+      <circle cx="23" cy="23" r="7.5" stroke="#60A5FA" stroke-width="1.35"/>
+      <polygon points="26.8,19.2 24.2,24.2 19.2,26.8 21.8,21.8" fill="#93C5FD"/>
+      <circle cx="23" cy="23" r="1.1" fill="#09090B"/>
+      <text x="46" y="27.5" fill="#F0F6FC" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">WebKit2GTK</text>
+      <text x="354" y="27" text-anchor="end" fill="#7D8590" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Browser Engine</text>
     </g>
   </g>
 </svg>
