@@ -20,7 +20,7 @@
     <img src="https://img.shields.io/github/followers/azidovex?style=for-the-badge&logo=github&logoColor=white&color=fbbf24&labelColor=0b0b14" alt="GitHub Followers" />
   </a>
   <a href="https://github.com/azidovex?tab=repositories" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Public_Repos-4_Flagships-38bdf8?style=for-the-badge&logo=github&logoColor=white&labelColor=0b0b14" alt="4 Public Flagships" />
+    <img src="https://img.shields.io/badge/Public_Repos-5_Flagships-38bdf8?style=for-the-badge&logo=github&logoColor=white&labelColor=0b0b14" alt="5 Public Flagships" />
   </a>
   <a href="https://azidovex.cv" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Primary-Python_86%25-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B&labelColor=0b0b14" alt="Primary Language: Python 86%" />
@@ -115,6 +115,20 @@ Independent open-source software engineer crafting **high-craft desktop systems*
         <a href="https://cpp-syllabus.pages.dev" target="_blank" rel="noopener noreferrer"><strong>Launch Live ↗</strong></a>
         &nbsp;·&nbsp;
         <a href="https://github.com/azidovex/cpp-syllabus" target="_blank" rel="noopener noreferrer"><strong>Source Code</strong></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>prompt-test <a href="https://github.com/azidovex/prompt-test"><code>prompt-test</code></a></h3>
+      <p><strong>pytest for prompts.</strong> Zero-DSL Python <code>pytest11</code> plugin to catch LLM regressions before your users do — featuring multi-trial flakiness detection, <strong>14.9x faster</strong> local WAL SQLite caching, commit-level CI regression diffs, automatic secret redaction, and offline/cloud support for <strong>Ollama</strong>, <strong>OpenAI</strong>, <strong>Anthropic</strong>, and <strong>Gemini</strong> (92% test coverage, MIT).</p>
+      <p><code>Python 3.11+</code> · <code>pytest11</code> · <code>SQLite WAL</code> · <code>LLM Evaluation</code> · <code>GitHub Actions</code> · <code>PyPI: pytest-prompt-test</code></p>
+      <p>
+        <a href="https://azidovex.github.io/prompt-test" target="_blank" rel="noopener noreferrer"><strong>Documentation ↗</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/azidovex/prompt-test" target="_blank" rel="noopener noreferrer"><strong>Source Code</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://pypi.org/project/pytest-prompt-test/" target="_blank" rel="noopener noreferrer"><strong>PyPI Package</strong></a>
       </p>
     </td>
   </tr>
