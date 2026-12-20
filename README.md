@@ -20,7 +20,7 @@
     <img src="https://img.shields.io/github/followers/azidovex?style=for-the-badge&logo=github&logoColor=white&color=fbbf24&labelColor=0b0b14" alt="GitHub Followers" />
   </a>
   <a href="https://github.com/azidovex?tab=repositories" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Public_Repos-5_Flagships-38bdf8?style=for-the-badge&logo=github&logoColor=white&labelColor=0b0b14" alt="5 Public Flagships" />
+    <img src="https://img.shields.io/badge/Public_Repos-7_Flagships-38bdf8?style=for-the-badge&logo=github&logoColor=white&labelColor=0b0b14" alt="7 Public Flagships" />
   </a>
   <a href="https://azidovex.cv" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Primary-Python_86%25-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B&labelColor=0b0b14" alt="Primary Language: Python 86%" />
@@ -115,6 +115,32 @@ Independent open-source software engineer crafting **high-craft desktop systems*
         <a href="https://cpp-syllabus.pages.dev" target="_blank" rel="noopener noreferrer"><strong>Launch Live ↗</strong></a>
         &nbsp;·&nbsp;
         <a href="https://github.com/azidovex/cpp-syllabus" target="_blank" rel="noopener noreferrer"><strong>Source Code</strong></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>agent-pdb <a href="https://github.com/azidovex/agent-pdb"><code>agent-pdb</code></a></h3>
+      <p><strong>pdb for AI agents.</strong> 100% local-first Python debugger that records every tool call, LLM call, and state snapshot into SQLite WAL — supporting <strong>true time-travel replay</strong> from any step N with zero repeat API spend, run diffs, CI gates, and an offline Web UI (92% coverage, MIT).</p>
+      <p><code>Python 3.11+</code> · <code>SQLite WAL</code> · <code>Time-Travel Replay</code> · <code>Offline Web UI</code> · <code>PyPI: agent-pdb</code></p>
+      <p>
+        <a href="https://azidovex.github.io/agent-pdb" target="_blank" rel="noopener noreferrer"><strong>Documentation ↗</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/azidovex/agent-pdb" target="_blank" rel="noopener noreferrer"><strong>Source Code</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://pypi.org/project/agent-pdb/" target="_blank" rel="noopener noreferrer"><strong>PyPI</strong></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>mcp-audit <a href="https://github.com/azidovex/mcp-audit"><code>mcp-audit</code></a></h3>
+      <p><strong>Security scanner, fuzzer &amp; CI test runner for MCP servers.</strong> Speaks native MCP JSON-RPC 2.0 to stop tool poisoning, BiDi Unicode smuggling, cross-tool shadowing, hardcoded secrets, and post-approval rug pulls via SHA-256 lockfiles across <strong>22 rules</strong> (90% coverage, SARIF, MIT).</p>
+      <p><code>Python 3.11+</code> · <code>MCP JSON-RPC</code> · <code>22 Rules</code> · <code>Fuzzer</code> · <code>SARIF</code> · <code>PyPI: mcp-server-scanner</code></p>
+      <p>
+        <a href="https://azidovex.github.io/mcp-audit" target="_blank" rel="noopener noreferrer"><strong>Documentation ↗</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/azidovex/mcp-audit" target="_blank" rel="noopener noreferrer"><strong>Source Code</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://pypi.org/project/mcp-server-scanner/" target="_blank" rel="noopener noreferrer"><strong>PyPI</strong></a>
       </p>
     </td>
   </tr>
