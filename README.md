@@ -10,8 +10,8 @@
   <a href="https://azidovex.cv" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Portfolio-azidovex.cv-8b5cf6?style=for-the-badge&logo=safari&logoColor=white&labelColor=0b0b14" alt="Portfolio azidovex.cv" />
   </a>
-  <a href="https://x.com/aurasqlm" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/X-@aurasqlm-0b0b14?style=for-the-badge&logo=x&logoColor=white&labelColor=181825" alt="X @aurasqlm" />
+  <a href="https://x.com/azidovex" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/X-@azidovex-0b0b14?style=for-the-badge&logo=x&logoColor=white&labelColor=181825" alt="X @azidovex" />
   </a>
   <a href="mailto:hi@azidovex.cv">
     <img src="https://img.shields.io/badge/Email-hi@azidovex.cv-f97316?style=for-the-badge&logo=protonmail&logoColor=white&labelColor=0b0b14" alt="Email hi@azidovex.cv" />
@@ -197,13 +197,13 @@ Interested in collaborating on **open-source Linux desktop craft**, **edge AI in
 
 - **Portfolio & Showcase:** [azidovex.cv](https://azidovex.cv)
 - **Primary Email:** [hi@azidovex.cv](mailto:hi@azidovex.cv) *(fallback: [hi@azidovex.bond](mailto:hi@azidovex.bond))*
-- **X (Twitter):** [@aurasqlm](https://x.com/aurasqlm)
+- **X (Twitter):** [@azidovex](https://x.com/azidovex)
 - **GitHub:** [github.com/azidovex](https://github.com/azidovex)
 
 <br />
 
 <div align="center">
   <a href="https://azidovex.cv" target="_blank" rel="noopener noreferrer">
-    <img src="./assets/footer-wave.svg" alt="azidovex.cv · hi@azidovex.cv · @aurasqlm" width="100%" />
+    <img src="./assets/footer-wave.svg" alt="azidovex.cv · hi@azidovex.cv · @azidovex" width="100%" />
   </a>
 </div>

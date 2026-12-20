@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" fill="none" role="img" aria-label="azidovex footer — azidovex.cv · hi@azidovex.cv · @aurasqlm">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" fill="none" role="img" aria-label="azidovex footer — azidovex.cv · hi@azidovex.cv · @azidovex">
   <defs>
     <clipPath id="footer-clip">
       <rect width="1200" height="110" rx="20"/>
@@ -41,7 +41,7 @@
 
     <!-- Right Footer Signature -->
     <text x="1164" y="52" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="500">
-      <tspan fill="#E4E4E7">azidovex.cv</tspan><tspan fill="#52525B">  ·  </tspan><tspan fill="#D4D4D8">hi@azidovex.cv</tspan><tspan fill="#52525B">  ·  </tspan><tspan fill="#A1A1AA">@aurasqlm</tspan>
+      <tspan fill="#E4E4E7">azidovex.cv</tspan><tspan fill="#52525B">  ·  </tspan><tspan fill="#D4D4D8">hi@azidovex.cv</tspan><tspan fill="#52525B">  ·  </tspan><tspan fill="#A1A1AA">@azidovex</tspan>
     </text>
   </g>
 
