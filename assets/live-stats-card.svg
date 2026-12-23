@@ -22,7 +22,7 @@
     <g transform="translate(928, 12)">
       <rect x="0" y="0" width="208" height="26" rx="6" fill="#0B0D12" stroke="#21262D" stroke-width="1" />
       <circle cx="14" cy="13" r="3.5" fill="#3FB950" />
-      <text x="26" y="17" fill="#8B949E" font-size="11" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">2026-12-22 06:44 UTC</text>
+      <text x="26" y="17" fill="#8B949E" font-size="11" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">2026-12-23 06:43 UTC</text>
     </g>
   </g>
 
@@ -42,8 +42,8 @@
 
     <!-- KPI 2: Codebase -->
     <text x="306" y="25" fill="#8B949E" font-size="10.5" font-weight="600" letter-spacing="1" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">CODEBASE</text>
-    <text x="306" y="55" fill="#F0F6FC" font-size="25" font-weight="700" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">2.87 MB</text>
-    <text x="546" y="54" text-anchor="end" fill="#7D8590" font-size="11" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">2,872,841 B</text>
+    <text x="306" y="55" fill="#F0F6FC" font-size="25" font-weight="700" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">2.89 MB</text>
+    <text x="546" y="54" text-anchor="end" fill="#7D8590" font-size="11" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">2,890,613 B</text>
 
     <!-- KPI 3: Primary Language -->
     <text x="590" y="25" fill="#8B949E" font-size="10.5" font-weight="600" letter-spacing="1" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">PRIMARY LANG</text>
@@ -52,7 +52,7 @@
 
     <!-- KPI 4: Last Sync -->
     <text x="874" y="25" fill="#8B949E" font-size="10.5" font-weight="600" letter-spacing="1" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">LAST SYNC (UTC)</text>
-    <text x="874" y="53" fill="#F0F6FC" font-size="18.5" font-weight="600" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">Dec 22 · 06:44</text>
+    <text x="874" y="53" fill="#F0F6FC" font-size="18.5" font-weight="600" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">Dec 23 · 06:43</text>
     <text x="1114" y="54" text-anchor="end" fill="#3FB950" font-size="10.5" font-weight="600" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">AUTO</text>
   </g>
 
