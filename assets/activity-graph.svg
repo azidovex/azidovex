@@ -20,13 +20,13 @@
     <!-- Structured Metric Chips -->
     <g transform="translate(768, 12)">
       <rect x="0" y="0" width="114" height="26" rx="6" fill="#0B0D12" stroke="#21262D" stroke-width="1" />
-      <text x="57" y="17" text-anchor="middle" fill="#E6EDF3" font-size="11" font-weight="600" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">30D: 97</text>
+      <text x="57" y="17" text-anchor="middle" fill="#E6EDF3" font-size="11" font-weight="600" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">30D: 100</text>
 
       <rect x="122" y="0" width="118" height="26" rx="6" fill="#0B0D12" stroke="#21262D" stroke-width="1" />
       <text x="181" y="17" text-anchor="middle" fill="#58A6FF" font-size="11" font-weight="600" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">PEAK: 24/d</text>
 
       <rect x="248" y="0" width="120" height="26" rx="6" fill="#0B0D12" stroke="#21262D" stroke-width="1" />
-      <text x="308" y="17" text-anchor="middle" fill="#3FB950" font-size="11" font-weight="600" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">ACTIVE: 10d</text>
+      <text x="308" y="17" text-anchor="middle" fill="#3FB950" font-size="11" font-weight="600" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">ACTIVE: 11d</text>
     </g>
   </g>
 
@@ -47,47 +47,48 @@
   </g>
 
   <!-- Subtle Area Fill + Razor-Sharp 2px Monotone Spline -->
-  <path d="M 64.0 224.0 C 76.6 224.0, 89.3 224.0, 101.9 224.0 C 114.6 224.0, 127.2 224.0, 139.9 224.0 C 152.5 224.0, 165.1 224.0, 177.8 224.0 C 190.4 224.0, 203.1 224.0, 215.7 224.0 C 228.4 224.0, 241.0 224.0, 253.7 224.0 C 266.3 224.0, 278.9 224.0, 291.6 224.0 C 304.2 224.0, 316.9 224.0, 329.5 224.0 C 342.2 224.0, 354.8 219.4, 367.4 219.4 C 380.1 219.4, 392.7 224.0, 405.4 224.0 C 418.0 224.0, 430.7 205.6, 443.3 205.6 C 456.0 205.6, 468.6 214.8, 481.2 214.8 C 493.9 214.8, 506.5 214.8, 519.2 214.8 C 531.8 214.8, 544.5 224.0, 557.1 224.0 C 569.7 224.0, 582.4 224.0, 595.0 224.0 C 607.7 224.0, 620.3 224.0, 633.0 224.0 C 645.6 224.0, 658.3 224.0, 670.9 224.0 C 683.5 224.0, 696.2 224.0, 708.8 224.0 C 721.5 224.0, 734.1 214.8, 746.8 214.8 C 759.4 214.8, 772.0 224.0, 784.7 224.0 C 797.3 224.0, 810.0 224.0, 822.6 224.0 C 835.3 224.0, 847.9 224.0, 860.6 224.0 C 873.2 224.0, 885.8 155.0, 898.5 155.0 C 911.1 155.0, 923.8 224.0, 936.4 224.0 C 949.1 224.0, 961.7 181.8, 974.3 164.2 C 987.0 146.6, 999.6 122.8, 1012.3 118.2 C 1024.9 113.6, 1037.6 113.6, 1050.2 113.6 C 1062.9 113.6, 1075.5 155.0, 1088.1 173.4 C 1100.8 191.8, 1113.4 224.0, 1126.1 224.0 C 1138.7 224.0, 1151.4 224.0, 1164.0 224.0 L 1164.0 224.0 L 64.0 224.0 Z" fill="url(#swissArea)" />
-  <path d="M 64.0 224.0 C 76.6 224.0, 89.3 224.0, 101.9 224.0 C 114.6 224.0, 127.2 224.0, 139.9 224.0 C 152.5 224.0, 165.1 224.0, 177.8 224.0 C 190.4 224.0, 203.1 224.0, 215.7 224.0 C 228.4 224.0, 241.0 224.0, 253.7 224.0 C 266.3 224.0, 278.9 224.0, 291.6 224.0 C 304.2 224.0, 316.9 224.0, 329.5 224.0 C 342.2 224.0, 354.8 219.4, 367.4 219.4 C 380.1 219.4, 392.7 224.0, 405.4 224.0 C 418.0 224.0, 430.7 205.6, 443.3 205.6 C 456.0 205.6, 468.6 214.8, 481.2 214.8 C 493.9 214.8, 506.5 214.8, 519.2 214.8 C 531.8 214.8, 544.5 224.0, 557.1 224.0 C 569.7 224.0, 582.4 224.0, 595.0 224.0 C 607.7 224.0, 620.3 224.0, 633.0 224.0 C 645.6 224.0, 658.3 224.0, 670.9 224.0 C 683.5 224.0, 696.2 224.0, 708.8 224.0 C 721.5 224.0, 734.1 214.8, 746.8 214.8 C 759.4 214.8, 772.0 224.0, 784.7 224.0 C 797.3 224.0, 810.0 224.0, 822.6 224.0 C 835.3 224.0, 847.9 224.0, 860.6 224.0 C 873.2 224.0, 885.8 155.0, 898.5 155.0 C 911.1 155.0, 923.8 224.0, 936.4 224.0 C 949.1 224.0, 961.7 181.8, 974.3 164.2 C 987.0 146.6, 999.6 122.8, 1012.3 118.2 C 1024.9 113.6, 1037.6 113.6, 1050.2 113.6 C 1062.9 113.6, 1075.5 155.0, 1088.1 173.4 C 1100.8 191.8, 1113.4 224.0, 1126.1 224.0 C 1138.7 224.0, 1151.4 224.0, 1164.0 224.0" stroke="#58A6FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 64.0 224.0 C 76.6 224.0, 89.3 224.0, 101.9 224.0 C 114.6 224.0, 127.2 224.0, 139.9 224.0 C 152.5 224.0, 165.1 224.0, 177.8 224.0 C 190.4 224.0, 203.1 224.0, 215.7 224.0 C 228.4 224.0, 241.0 224.0, 253.7 224.0 C 266.3 224.0, 278.9 224.0, 291.6 224.0 C 304.2 224.0, 316.9 219.4, 329.5 219.4 C 342.2 219.4, 354.8 224.0, 367.4 224.0 C 380.1 224.0, 392.7 205.6, 405.4 205.6 C 418.0 205.6, 430.7 214.8, 443.3 214.8 C 456.0 214.8, 468.6 214.8, 481.2 214.8 C 493.9 214.8, 506.5 224.0, 519.2 224.0 C 531.8 224.0, 544.5 224.0, 557.1 224.0 C 569.7 224.0, 582.4 224.0, 595.0 224.0 C 607.7 224.0, 620.3 224.0, 633.0 224.0 C 645.6 224.0, 658.3 224.0, 670.9 224.0 C 683.5 224.0, 696.2 214.8, 708.8 214.8 C 721.5 214.8, 734.1 224.0, 746.8 224.0 C 759.4 224.0, 772.0 224.0, 784.7 224.0 C 797.3 224.0, 810.0 224.0, 822.6 224.0 C 835.3 224.0, 847.9 155.0, 860.6 155.0 C 873.2 155.0, 885.8 224.0, 898.5 224.0 C 911.1 224.0, 923.8 181.8, 936.4 164.2 C 949.1 146.6, 961.7 122.8, 974.3 118.2 C 987.0 113.6, 999.6 113.6, 1012.3 113.6 C 1024.9 113.6, 1037.6 155.0, 1050.2 173.4 C 1062.9 191.8, 1075.5 224.0, 1088.1 224.0 C 1100.8 224.0, 1113.4 210.2, 1126.1 210.2 C 1138.7 210.2, 1151.4 219.4, 1164.0 224.0 L 1164.0 224.0 L 64.0 224.0 Z" fill="url(#swissArea)" />
+  <path d="M 64.0 224.0 C 76.6 224.0, 89.3 224.0, 101.9 224.0 C 114.6 224.0, 127.2 224.0, 139.9 224.0 C 152.5 224.0, 165.1 224.0, 177.8 224.0 C 190.4 224.0, 203.1 224.0, 215.7 224.0 C 228.4 224.0, 241.0 224.0, 253.7 224.0 C 266.3 224.0, 278.9 224.0, 291.6 224.0 C 304.2 224.0, 316.9 219.4, 329.5 219.4 C 342.2 219.4, 354.8 224.0, 367.4 224.0 C 380.1 224.0, 392.7 205.6, 405.4 205.6 C 418.0 205.6, 430.7 214.8, 443.3 214.8 C 456.0 214.8, 468.6 214.8, 481.2 214.8 C 493.9 214.8, 506.5 224.0, 519.2 224.0 C 531.8 224.0, 544.5 224.0, 557.1 224.0 C 569.7 224.0, 582.4 224.0, 595.0 224.0 C 607.7 224.0, 620.3 224.0, 633.0 224.0 C 645.6 224.0, 658.3 224.0, 670.9 224.0 C 683.5 224.0, 696.2 214.8, 708.8 214.8 C 721.5 214.8, 734.1 224.0, 746.8 224.0 C 759.4 224.0, 772.0 224.0, 784.7 224.0 C 797.3 224.0, 810.0 224.0, 822.6 224.0 C 835.3 224.0, 847.9 155.0, 860.6 155.0 C 873.2 155.0, 885.8 224.0, 898.5 224.0 C 911.1 224.0, 923.8 181.8, 936.4 164.2 C 949.1 146.6, 961.7 122.8, 974.3 118.2 C 987.0 113.6, 999.6 113.6, 1012.3 113.6 C 1024.9 113.6, 1037.6 155.0, 1050.2 173.4 C 1062.9 191.8, 1075.5 224.0, 1088.1 224.0 C 1100.8 224.0, 1113.4 210.2, 1126.1 210.2 C 1138.7 210.2, 1151.4 219.4, 1164.0 224.0" stroke="#58A6FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 
   <!-- Crisp Active Nodes -->
   <g>
-    <circle cx="367.4" cy="219.4" r="3.8" fill="#0D1117" stroke="#58A6FF" stroke-width="2" />
-    <circle cx="443.3" cy="205.6" r="3.8" fill="#0D1117" stroke="#58A6FF" stroke-width="2" />
+    <circle cx="329.5" cy="219.4" r="3.8" fill="#0D1117" stroke="#58A6FF" stroke-width="2" />
+    <circle cx="405.4" cy="205.6" r="3.8" fill="#0D1117" stroke="#58A6FF" stroke-width="2" />
+    <circle cx="443.3" cy="214.8" r="3.8" fill="#0D1117" stroke="#58A6FF" stroke-width="2" />
     <circle cx="481.2" cy="214.8" r="3.8" fill="#0D1117" stroke="#58A6FF" stroke-width="2" />
-    <circle cx="519.2" cy="214.8" r="3.8" fill="#0D1117" stroke="#58A6FF" stroke-width="2" />
-    <circle cx="746.8" cy="214.8" r="3.8" fill="#0D1117" stroke="#58A6FF" stroke-width="2" />
-    <circle cx="898.5" cy="155.0" r="3.8" fill="#0D1117" stroke="#58A6FF" stroke-width="2" />
-    <circle cx="974.3" cy="164.2" r="3.8" fill="#0D1117" stroke="#58A6FF" stroke-width="2" />
-    <circle cx="1012.3" cy="118.2" r="3.8" fill="#0D1117" stroke="#58A6FF" stroke-width="2" />
-    <circle cx="1050.2" cy="113.6" r="3.8" fill="#0D1117" stroke="#58A6FF" stroke-width="2" />
-    <circle cx="1088.1" cy="173.4" r="3.8" fill="#0D1117" stroke="#58A6FF" stroke-width="2" />
+    <circle cx="708.8" cy="214.8" r="3.8" fill="#0D1117" stroke="#58A6FF" stroke-width="2" />
+    <circle cx="860.6" cy="155.0" r="3.8" fill="#0D1117" stroke="#58A6FF" stroke-width="2" />
+    <circle cx="936.4" cy="164.2" r="3.8" fill="#0D1117" stroke="#58A6FF" stroke-width="2" />
+    <circle cx="974.3" cy="118.2" r="3.8" fill="#0D1117" stroke="#58A6FF" stroke-width="2" />
+    <circle cx="1012.3" cy="113.6" r="3.8" fill="#0D1117" stroke="#58A6FF" stroke-width="2" />
+    <circle cx="1050.2" cy="173.4" r="3.8" fill="#0D1117" stroke="#58A6FF" stroke-width="2" />
+    <circle cx="1126.1" cy="210.2" r="3.8" fill="#0D1117" stroke="#58A6FF" stroke-width="2" />
   </g>
 
   <!-- Peak Callout Annotation -->
 
   <g>
-    <line x1="1050.2" y1="97.6" x2="1050.2" y2="108.6" stroke="#58A6FF" stroke-opacity="0.6" stroke-width="1" stroke-dasharray="2 2" />
-    <rect x="972.2" y="75.6" width="156" height="22" rx="5" fill="#161B22" stroke="#388BFD" stroke-width="1" />
-    <text x="1050.2" y="90.1" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">PEAK · 24 · Dec 21</text>
+    <line x1="1012.3" y1="97.6" x2="1012.3" y2="108.6" stroke="#58A6FF" stroke-opacity="0.6" stroke-width="1" stroke-dasharray="2 2" />
+    <rect x="934.3" y="75.6" width="156" height="22" rx="5" fill="#161B22" stroke="#388BFD" stroke-width="1" />
+    <text x="1012.3" y="90.1" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">PEAK · 24 · Dec 21</text>
   </g>
 
   <!-- X-Axis Ticks & Dates -->
   <g>
     <line x1="64.0" y1="224" x2="64.0" y2="229" stroke="#30363D" stroke-width="1" />
-    <text x="64.0" y="244" text-anchor="middle" fill="#6E7681" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">Nov 25</text>
+    <text x="64.0" y="244" text-anchor="middle" fill="#6E7681" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">Nov 26</text>
     <line x1="253.7" y1="224" x2="253.7" y2="229" stroke="#30363D" stroke-width="1" />
-    <text x="253.7" y="244" text-anchor="middle" fill="#6E7681" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">Nov 30</text>
+    <text x="253.7" y="244" text-anchor="middle" fill="#6E7681" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">Dec 1</text>
     <line x1="443.3" y1="224" x2="443.3" y2="229" stroke="#30363D" stroke-width="1" />
-    <text x="443.3" y="244" text-anchor="middle" fill="#6E7681" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">Dec 5</text>
+    <text x="443.3" y="244" text-anchor="middle" fill="#6E7681" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">Dec 6</text>
     <line x1="633.0" y1="224" x2="633.0" y2="229" stroke="#30363D" stroke-width="1" />
-    <text x="633.0" y="244" text-anchor="middle" fill="#6E7681" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">Dec 10</text>
+    <text x="633.0" y="244" text-anchor="middle" fill="#6E7681" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">Dec 11</text>
     <line x1="822.6" y1="224" x2="822.6" y2="229" stroke="#30363D" stroke-width="1" />
-    <text x="822.6" y="244" text-anchor="middle" fill="#6E7681" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">Dec 15</text>
+    <text x="822.6" y="244" text-anchor="middle" fill="#6E7681" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">Dec 16</text>
     <line x1="1012.3" y1="224" x2="1012.3" y2="229" stroke="#30363D" stroke-width="1" />
-    <text x="1012.3" y="244" text-anchor="middle" fill="#6E7681" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">Dec 20</text>
+    <text x="1012.3" y="244" text-anchor="middle" fill="#6E7681" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">Dec 21</text>
     <line x1="1164.0" y1="224" x2="1164.0" y2="229" stroke="#30363D" stroke-width="1" />
-    <text x="1164.0" y="244" text-anchor="middle" fill="#6E7681" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">Dec 24</text>
+    <text x="1164.0" y="244" text-anchor="middle" fill="#6E7681" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">Dec 25</text>
   </g>
 
   <!-- Bottom 30-Day Contribution Intensity Heatmap Strip -->
@@ -102,28 +103,28 @@
     <rect x="306.4" y="278" width="23.6" height="14" rx="3" fill="#161B22" stroke="#21262D" stroke-opacity="0.8" stroke-width="0.8" />
     <rect x="334.0" y="278" width="23.6" height="14" rx="3" fill="#161B22" stroke="#21262D" stroke-opacity="0.8" stroke-width="0.8" />
     <rect x="361.6" y="278" width="23.6" height="14" rx="3" fill="#161B22" stroke="#21262D" stroke-opacity="0.8" stroke-width="0.8" />
-    <rect x="389.2" y="278" width="23.6" height="14" rx="3" fill="#161B22" stroke="#21262D" stroke-opacity="0.8" stroke-width="0.8" />
-    <rect x="416.8" y="278" width="23.6" height="14" rx="3" fill="#1B365D" stroke="#388BFD" stroke-opacity="0.4" stroke-width="0.8" />
-    <rect x="444.4" y="278" width="23.6" height="14" rx="3" fill="#161B22" stroke="#21262D" stroke-opacity="0.8" stroke-width="0.8" />
+    <rect x="389.2" y="278" width="23.6" height="14" rx="3" fill="#1B365D" stroke="#388BFD" stroke-opacity="0.4" stroke-width="0.8" />
+    <rect x="416.8" y="278" width="23.6" height="14" rx="3" fill="#161B22" stroke="#21262D" stroke-opacity="0.8" stroke-width="0.8" />
+    <rect x="444.4" y="278" width="23.6" height="14" rx="3" fill="#1B365D" stroke="#388BFD" stroke-opacity="0.4" stroke-width="0.8" />
     <rect x="472.0" y="278" width="23.6" height="14" rx="3" fill="#1B365D" stroke="#388BFD" stroke-opacity="0.4" stroke-width="0.8" />
     <rect x="499.6" y="278" width="23.6" height="14" rx="3" fill="#1B365D" stroke="#388BFD" stroke-opacity="0.4" stroke-width="0.8" />
-    <rect x="527.2" y="278" width="23.6" height="14" rx="3" fill="#1B365D" stroke="#388BFD" stroke-opacity="0.4" stroke-width="0.8" />
+    <rect x="527.2" y="278" width="23.6" height="14" rx="3" fill="#161B22" stroke="#21262D" stroke-opacity="0.8" stroke-width="0.8" />
     <rect x="554.8" y="278" width="23.6" height="14" rx="3" fill="#161B22" stroke="#21262D" stroke-opacity="0.8" stroke-width="0.8" />
     <rect x="582.4" y="278" width="23.6" height="14" rx="3" fill="#161B22" stroke="#21262D" stroke-opacity="0.8" stroke-width="0.8" />
     <rect x="610.0" y="278" width="23.6" height="14" rx="3" fill="#161B22" stroke="#21262D" stroke-opacity="0.8" stroke-width="0.8" />
     <rect x="637.6" y="278" width="23.6" height="14" rx="3" fill="#161B22" stroke="#21262D" stroke-opacity="0.8" stroke-width="0.8" />
-    <rect x="665.2" y="278" width="23.6" height="14" rx="3" fill="#161B22" stroke="#21262D" stroke-opacity="0.8" stroke-width="0.8" />
-    <rect x="692.8" y="278" width="23.6" height="14" rx="3" fill="#1B365D" stroke="#388BFD" stroke-opacity="0.4" stroke-width="0.8" />
+    <rect x="665.2" y="278" width="23.6" height="14" rx="3" fill="#1B365D" stroke="#388BFD" stroke-opacity="0.4" stroke-width="0.8" />
+    <rect x="692.8" y="278" width="23.6" height="14" rx="3" fill="#161B22" stroke="#21262D" stroke-opacity="0.8" stroke-width="0.8" />
     <rect x="720.4" y="278" width="23.6" height="14" rx="3" fill="#161B22" stroke="#21262D" stroke-opacity="0.8" stroke-width="0.8" />
     <rect x="748.0" y="278" width="23.6" height="14" rx="3" fill="#161B22" stroke="#21262D" stroke-opacity="0.8" stroke-width="0.8" />
-    <rect x="775.6" y="278" width="23.6" height="14" rx="3" fill="#161B22" stroke="#21262D" stroke-opacity="0.8" stroke-width="0.8" />
-    <rect x="803.2" y="278" width="23.6" height="14" rx="3" fill="#388BFD" stroke="#388BFD" stroke-opacity="0.4" stroke-width="0.8" />
-    <rect x="830.8" y="278" width="23.6" height="14" rx="3" fill="#161B22" stroke="#21262D" stroke-opacity="0.8" stroke-width="0.8" />
-    <rect x="858.4" y="278" width="23.6" height="14" rx="3" fill="#388BFD" stroke="#388BFD" stroke-opacity="0.4" stroke-width="0.8" />
+    <rect x="775.6" y="278" width="23.6" height="14" rx="3" fill="#388BFD" stroke="#388BFD" stroke-opacity="0.4" stroke-width="0.8" />
+    <rect x="803.2" y="278" width="23.6" height="14" rx="3" fill="#161B22" stroke="#21262D" stroke-opacity="0.8" stroke-width="0.8" />
+    <rect x="830.8" y="278" width="23.6" height="14" rx="3" fill="#388BFD" stroke="#388BFD" stroke-opacity="0.4" stroke-width="0.8" />
+    <rect x="858.4" y="278" width="23.6" height="14" rx="3" fill="#58A6FF" stroke="#388BFD" stroke-opacity="0.4" stroke-width="0.8" />
     <rect x="886.0" y="278" width="23.6" height="14" rx="3" fill="#58A6FF" stroke="#388BFD" stroke-opacity="0.4" stroke-width="0.8" />
-    <rect x="913.6" y="278" width="23.6" height="14" rx="3" fill="#58A6FF" stroke="#388BFD" stroke-opacity="0.4" stroke-width="0.8" />
-    <rect x="941.2" y="278" width="23.6" height="14" rx="3" fill="#25548F" stroke="#388BFD" stroke-opacity="0.4" stroke-width="0.8" />
-    <rect x="968.8" y="278" width="23.6" height="14" rx="3" fill="#161B22" stroke="#21262D" stroke-opacity="0.8" stroke-width="0.8" />
+    <rect x="913.6" y="278" width="23.6" height="14" rx="3" fill="#25548F" stroke="#388BFD" stroke-opacity="0.4" stroke-width="0.8" />
+    <rect x="941.2" y="278" width="23.6" height="14" rx="3" fill="#161B22" stroke="#21262D" stroke-opacity="0.8" stroke-width="0.8" />
+    <rect x="968.8" y="278" width="23.6" height="14" rx="3" fill="#1B365D" stroke="#388BFD" stroke-opacity="0.4" stroke-width="0.8" />
     <rect x="996.4" y="278" width="23.6" height="14" rx="3" fill="#161B22" stroke="#21262D" stroke-opacity="0.8" stroke-width="0.8" />
   </g>
 
